@@ -17,10 +17,13 @@
 !/assets/cover/cover-professional.png
 !/styles/
 /styles/*
+!/styles/book.css
+!/styles/forest-mist.css
 !/styles/modern-calm.css
 !/styles/modern-calm-handbook.css
 !/publish/
 /publish/*
+!/publish/rebuild_forest_mist.py
 !/publish/build_diet_modern.py
 !/publish/polish_diet_readability.py
 !/publish/print_diet.py

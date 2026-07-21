@@ -1,0 +1,40 @@
+/* Minimal handbook base — layout shell for Diet.html */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.book {
+  margin: 0;
+  padding: 0;
+}
+
+main#manuscript {
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+ul,
+ol {
+  padding-inline-start: 1.2rem;
+}
+
+table.book-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.visually-hidden,
+[hidden] {
+  display: none !important;
+}

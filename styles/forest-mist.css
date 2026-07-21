@@ -1,0 +1,808 @@
+/* Forest Mist — locked handbook theme (#2F6B4F) */
+
+:root {
+  --fm-accent: #2f6b4f;
+  --fm-accent-deep: #24553f;
+  --fm-accent-soft: #e7f0eb;
+  --fm-accent-mid: #c5d9cd;
+  --fm-bg: #f4f7f5;
+  --fm-surface: #ffffff;
+  --fm-text: #1c2420;
+  --fm-muted: #5f6d66;
+  --fm-border: #d7e2db;
+  --fm-radius: 14px;
+  --fm-radius-sm: 10px;
+  --fm-shadow: 0 1px 2px rgba(28, 36, 32, 0.04);
+}
+
+body.book.digital-handbook,
+body.book.composed-manuscript {
+  font-family: "IBM Plex Sans Arabic", "Noto Naskh Arabic", Tahoma, sans-serif;
+  font-size: 10.75pt;
+  line-height: 1.7;
+  color: var(--fm-text);
+  background: var(--fm-bg);
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1rem 1rem 2.5rem;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.book[data-design="forest-mist"] a {
+  color: var(--fm-accent);
+  text-decoration-color: rgba(47, 107, 79, 0.35);
+}
+
+body.book[data-design="forest-mist"] .section-title,
+body.book[data-design="forest-mist"] .day-title,
+body.book[data-design="forest-mist"] .recipe-title,
+body.book[data-design="forest-mist"] .week-index-title {
+  color: var(--fm-accent);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+body.book[data-design="forest-mist"] .subtitle,
+body.book[data-design="forest-mist"] .part-label,
+body.book[data-design="forest-mist"] .day-tagline {
+  color: var(--fm-muted);
+}
+
+/* ——— Cover ——— */
+.cover-page.cover-forest {
+  break-after: page;
+  page-break-after: always;
+  margin-bottom: 1rem;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--fm-border);
+  background:
+    linear-gradient(160deg, rgba(47, 107, 79, 0.92), rgba(36, 85, 63, 0.96)),
+    #2f6b4f;
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.cover-page.cover-forest .cover-hero {
+  position: relative;
+  width: 100%;
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.cover-page.cover-forest .cover-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.35;
+}
+
+.cover-page.cover-forest .cover-overlay {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 2.4rem 2rem 2.2rem;
+  color: #fff;
+}
+
+.cover-page.cover-forest .cover-title {
+  margin: 0 0 0.45rem;
+  font-size: clamp(1.8rem, 4vw, 2.35rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.25;
+}
+
+.cover-page.cover-forest .cover-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ——— Shared surfaces ——— */
+.toc,
+.chapter-page,
+.shopping-list,
+.recipe-card .body {
+  background: var(--fm-surface);
+  border: 1px solid var(--fm-border);
+  border-radius: var(--fm-radius);
+  box-shadow: var(--fm-shadow);
+}
+
+.toc,
+.chapter-page,
+.shopping-list {
+  padding: 1rem 1.1rem;
+  margin: 0.75rem 0;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.toc-list a {
+  display: block;
+  padding: 0.35rem 0.55rem;
+  border-radius: 8px;
+  text-decoration: none;
+  background: var(--fm-accent-soft);
+  color: var(--fm-accent-deep);
+  font-weight: 600;
+}
+
+.tip-box {
+  margin: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border-radius: var(--fm-radius-sm);
+  border: 1px solid var(--fm-border);
+  background: var(--fm-accent-soft);
+}
+
+.tip-label {
+  display: inline-block;
+  margin-inline-end: 0.35rem;
+  font-weight: 700;
+  color: var(--fm-accent);
+}
+
+.book-table th,
+.book-table td {
+  border: 1px solid var(--fm-border);
+  padding: 0.4rem 0.55rem;
+}
+
+.book-table th {
+  background: var(--fm-accent-soft);
+  color: var(--fm-accent-deep);
+}
+
+/* ——— Weeks index ——— */
+.weeks-index-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.week-index-row {
+  display: grid;
+  grid-template-columns: minmax(7rem, 9rem) 1fr auto;
+  align-items: center;
+  gap: 0.55rem 0.7rem;
+  padding: 0.55rem 0.7rem;
+  background: var(--fm-surface);
+  border: 1px solid var(--fm-border);
+  border-radius: var(--fm-radius);
+}
+
+.week-index-title {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.week-day-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.week-day-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.4rem;
+  padding: 0.32rem 0.48rem;
+  border-radius: 8px;
+  border: 1px solid var(--fm-accent-mid);
+  background: var(--fm-accent-soft);
+  color: var(--fm-accent-deep);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.week-shop-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 9px;
+  border: 1.5px solid var(--fm-accent);
+  background: var(--fm-surface);
+  color: var(--fm-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.week-shop-link::before {
+  content: "▤";
+  font-size: 0.85rem;
+  opacity: 0.85;
+}
+
+/* ——— Day page (mockup-day-final) ——— */
+.meal-day.forest-day {
+  position: relative;
+  margin: 0.9rem 0 1.1rem;
+  padding: 1.15rem 1.1rem 1rem;
+  background: var(--fm-bg);
+  border: 1px solid var(--fm-border);
+  border-radius: 18px;
+  break-before: page;
+  page-break-before: always;
+}
+
+.forest-day .day-header {
+  text-align: center;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0;
+  border: 0;
+}
+
+.forest-day .day-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin: 0;
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  color: var(--fm-accent);
+}
+
+.forest-day .day-title .leaf {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 0 70% 40% 70%;
+  background: var(--fm-accent);
+  transform: rotate(-25deg);
+  flex: 0 0 auto;
+}
+
+.forest-day .day-tagline {
+  margin: 0.35rem 0 0.85rem;
+  font-size: 0.92rem;
+}
+
+.forest-day .day-macros {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.35rem;
+  padding: 0.7rem 0.55rem;
+  background: #eef2f0;
+  border-radius: 16px;
+  border: 1px solid var(--fm-border);
+}
+
+.forest-day .day-macros .macro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  text-align: center;
+  padding: 0.15rem 0.2rem;
+  border-inline-end: 1px solid #d5ddd8;
+}
+
+.forest-day .day-macros .macro:last-child {
+  border-inline-end: 0;
+}
+
+.forest-day .day-macros .macro strong {
+  font-size: 1.15rem;
+  font-weight: 750;
+  color: var(--fm-text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+.forest-day .day-macros .macro span {
+  font-size: 0.72rem;
+  color: var(--fm-muted);
+}
+
+.forest-day .day-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-inline-start: 0.15rem;
+  padding-inline-end: 2.1rem;
+}
+
+.forest-day .day-timeline::before {
+  content: "";
+  position: absolute;
+  inset-inline-end: 0.72rem;
+  top: 0.4rem;
+  bottom: 0.4rem;
+  width: 3px;
+  background: var(--fm-accent);
+  border-radius: 999px;
+}
+
+.forest-day .meal-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  background: var(--fm-surface);
+  border: 1px solid var(--fm-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--fm-shadow);
+}
+
+.forest-day .meal-card::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -1.55rem;
+  top: 1.15rem;
+  width: 0.78rem;
+  height: 0.78rem;
+  border-radius: 50%;
+  background: var(--fm-accent);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 2px var(--fm-accent);
+}
+
+.forest-day .meal-card-top {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  padding: 0.85rem 0.95rem 0.55rem;
+  align-items: start;
+}
+
+.forest-day .slot-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  min-width: 3.6rem;
+  color: var(--fm-accent);
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+.forest-day .slot-time .slot-label {
+  font-size: 0.8rem;
+}
+
+.forest-day .slot-time .slot-clock {
+  font-size: 0.72rem;
+  color: var(--fm-muted);
+  font-weight: 600;
+  direction: ltr;
+}
+
+.forest-day .meal-main {
+  min-width: 0;
+}
+
+.forest-day .slot-meal,
+.forest-day .recipe-name-link {
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--fm-text);
+  text-decoration: none;
+}
+
+.forest-day .recipe-name-link:hover {
+  color: var(--fm-accent);
+  text-decoration: underline;
+}
+
+.forest-day .slot-macros {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  color: var(--fm-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.forest-day .slot-practical,
+.forest-day .meta.alt {
+  margin: 0.15rem 0;
+  font-size: 0.78rem;
+  color: var(--fm-muted);
+}
+
+.forest-day .slot-ings {
+  margin: 0;
+  padding: 0 0.95rem 0.55rem;
+}
+
+.forest-day .slot-ings h4 {
+  margin: 0 0 0.3rem;
+  font-size: 0.72rem;
+  color: var(--fm-muted);
+  font-weight: 700;
+}
+
+.forest-day .slot-ings ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.18rem;
+}
+
+.forest-day .slot-ings li {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  padding: 0.12rem 0;
+  border-bottom: 1px dashed #e6ece8;
+}
+
+.forest-day .slot-ings li:last-child {
+  border-bottom: 0;
+}
+
+.forest-day .slot-ings .ing-g {
+  font-weight: 700;
+  color: var(--fm-text);
+  white-space: nowrap;
+  direction: ltr;
+  font-variant-numeric: tabular-nums;
+}
+
+.forest-day .slot-ings .ing-g::after {
+  content: " جم";
+  font-weight: 600;
+  font-size: 0.75em;
+  color: var(--fm-muted);
+}
+
+.forest-day .meal-card-foot {
+  margin: 0;
+  padding: 0.45rem 0.95rem;
+  background: #eef2f0;
+  border-top: 1px solid var(--fm-border);
+  font-size: 0.78rem;
+  color: var(--fm-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.forest-day .meal-card-foot::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 0 70% 40% 70%;
+  background: var(--fm-accent);
+  transform: rotate(-25deg);
+  flex: 0 0 auto;
+  opacity: 0.85;
+}
+
+.forest-day .day-footer-bar {
+  margin-top: 0.85rem;
+  padding: 0.65rem 0.9rem;
+  background: #eef2f0;
+  border: 1px solid var(--fm-border);
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--fm-muted);
+}
+
+.forest-day .day-footer-bar::after {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-inline-start: 0.4rem;
+  border-radius: 0 70% 40% 70%;
+  background: var(--fm-accent);
+  transform: rotate(-25deg);
+  vertical-align: middle;
+}
+
+/* ——— Shopping ——— */
+.shopping-list.forest-shop {
+  background: var(--fm-bg);
+  border: 0;
+  box-shadow: none;
+  padding: 0.4rem 0.2rem 1rem;
+}
+
+.shopping-list.forest-shop .chapter-cover {
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+
+.shopping-list.forest-shop .shopping-back {
+  margin: 0 0 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.shopping-list.forest-shop .shop-cat {
+  margin: 0 0 0.75rem;
+  padding: 0.75rem 0.85rem;
+  background: var(--fm-surface);
+  border: 1px solid var(--fm-border);
+  border-radius: 14px;
+}
+
+.shopping-list.forest-shop .shop-cat-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.45rem;
+  color: var(--fm-accent);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.shopping-list.forest-shop .shopping-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.shopping-list.forest-shop .shopping-items li {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.48rem 0.1rem;
+  border-bottom: 1px solid #e8eeea;
+  font-size: 0.9rem;
+  background: transparent;
+  border-radius: 0;
+}
+
+.shopping-list.forest-shop .shopping-items li:last-child {
+  border-bottom: 0;
+}
+
+.shopping-list.forest-shop .shop-check {
+  width: 1rem;
+  height: 1rem;
+  border: 1.5px solid var(--fm-accent-mid);
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.shopping-list.forest-shop .shop-qty {
+  font-weight: 700;
+  color: var(--fm-text);
+  direction: ltr;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ——— Recipes ——— */
+.touch-category-section {
+  margin: 1rem 0;
+}
+
+.touch-category-header {
+  margin: 0.4rem 0 0.75rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--fm-accent-soft);
+  border: 1px solid var(--fm-border);
+  border-radius: var(--fm-radius);
+}
+
+.touch-category-header h2 {
+  margin: 0 0 0.25rem;
+  color: var(--fm-accent);
+}
+
+.touch-category-header p {
+  margin: 0;
+  color: var(--fm-muted);
+  font-size: 0.9rem;
+}
+
+.recipe-card.forest-recipe {
+  break-before: page;
+  page-break-before: always;
+  margin: 0.7rem 0;
+}
+
+.recipe-card.forest-recipe .body {
+  padding: 0.9rem 1rem;
+}
+
+.recipe-card.forest-recipe .touch-category {
+  margin: 0 0 0.25rem;
+  color: var(--fm-accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.recipe-card.forest-recipe .recipe-title {
+  margin: 0 0 0.55rem;
+  font-size: 1.2rem;
+}
+
+.recipe-card.forest-recipe .recipe-meta-line {
+  margin: 0 0 0.55rem;
+  color: var(--fm-muted);
+  font-size: 0.84rem;
+}
+
+.recipe-card.forest-recipe .macro-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.7rem;
+  margin: 0 0 0.7rem;
+  padding: 0.45rem 0.6rem;
+  background: var(--fm-accent-soft);
+  border-radius: 10px;
+  font-size: 0.84rem;
+}
+
+.recipe-card.forest-recipe .ingredient-lines,
+.recipe-card.forest-recipe .spice-lines {
+  list-style: none;
+  margin: 0.2rem 0 0.7rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem 0.55rem;
+}
+
+.recipe-card.forest-recipe .ingredient-lines li,
+.recipe-card.forest-recipe .spice-lines li {
+  padding: 0.3rem 0.45rem;
+  background: var(--fm-bg);
+  border: 1px solid var(--fm-border);
+  border-radius: 8px;
+  font-size: 0.84rem;
+}
+
+.recipe-card.forest-recipe .steps-detailed {
+  margin: 0.2rem 0 0.5rem;
+  padding-inline-start: 1.2rem;
+}
+
+.recipe-card.forest-recipe .steps-detailed li {
+  margin-bottom: 0.45rem;
+  line-height: 1.75;
+}
+
+.recipe-card.forest-recipe .recipe-notes {
+  margin-top: 0.55rem;
+  padding: 0.55rem 0.7rem;
+  background: var(--fm-bg);
+  border-radius: 10px;
+  border: 1px solid var(--fm-border);
+  font-size: 0.86rem;
+  color: var(--fm-muted);
+}
+
+/* ——— Calories / ingredients guide ——— */
+.calories-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.calories-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.cal-card {
+  background: var(--fm-bg);
+  border: 1px solid var(--fm-border);
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+}
+
+.cal-name {
+  margin: 0 0 0.15rem;
+  font-weight: 700;
+  color: var(--fm-text);
+}
+
+.cal-meta {
+  margin: 0 0 0.3rem;
+  font-size: 0.72rem;
+  color: var(--fm-muted);
+}
+
+.cal-macros {
+  display: grid;
+  gap: 0.1rem;
+  font-size: 0.78rem;
+  color: var(--fm-muted);
+}
+
+.cal-macros strong {
+  color: var(--fm-text);
+}
+
+.calories-cat-heading {
+  margin: 1rem 0 0.45rem;
+  color: var(--fm-accent);
+}
+
+/* ——— Responsive ——— */
+@media (max-width: 760px) {
+  .week-index-row {
+    grid-template-columns: 1fr;
+  }
+
+  .forest-day .day-macros {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .forest-day .day-macros .macro:nth-child(2) {
+    border-inline-end: 0;
+  }
+
+  .forest-day .day-timeline {
+    padding-inline-end: 1.5rem;
+  }
+
+  .calories-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .recipe-card.forest-recipe .ingredient-lines,
+  .recipe-card.forest-recipe .spice-lines {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ——— Print ——— */
+@media print {
+  @page {
+    margin: 10mm 10mm 12mm;
+
+    @bottom-center {
+      content: counter(page);
+      font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+      font-size: 9pt;
+      color: #5f6d66;
+    }
+  }
+
+  body.book[data-design="forest-mist"] {
+    background: #fff;
+    max-width: none;
+    padding: 0;
+    font-size: 10pt;
+  }
+
+  body.book[data-design="forest-mist"] a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .weeks-plan-combined,
+  .meal-day.forest-day,
+  .shopping-list,
+  .recipe-card.forest-recipe,
+  .touch-category-section {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .meal-day.forest-day {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
