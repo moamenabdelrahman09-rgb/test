@@ -39,13 +39,17 @@
 **المجموع:** 243 وصفة
 
 ## ملفات العمل الأساسية
-- `book/export/Diet.html` — المصدر الحالي
+- `book/export/Diet.html` — الدليل المُجمّع (Forest Mist)
+- `book/export/Diet.source.html` — لقطة المصدر قبل إعادة البناء (محلية)
+- `publish/rebuild_forest_mist.py` — إعادة البناء للقالب النهائي
 - `publish/print_diet.py` — تصدير PDF
-- `publish/rebuild_diet_modern_calm.py` / `publish/build_diet_modern.py` — البناء
-- `styles/modern-calm.css` / `styles/modern-calm-handbook.css` — الثيم
+- `styles/forest-mist.css` · `styles/book.css` — الثيم المعتمد
 - `assets/cover/cover-professional.png` — الغلاف
+- `assets/diet-handbook/mockup-day-final.png` — مرجع صفحة اليوم
 
-## لسه متنفّذش
-- بناء HTML بالقالب النهائي لكل الأيام
-- استيراد الوصفات + ربط الروابط
-- تصدير PDF ومراجعة
+## حالة التنفيذ
+- [x] بناء HTML بالقالب النهائي لكل الأيام (Forest Mist · عنوان الأسبوع/اليوم · ماكروز مضغوطة)
+- [x] استيراد 243 وصفة من `book/recipe-library/` بدون تعديل المحتوى
+- [x] قوائم شراء أسبوعية من مكوّنات الأيام + روابط «طلبات الأسبوع»
+- [x] ربط أسماء الوجبات بالوصفات عند التطابق
+- [ ] تصدير PDF ومراجعة بصرية نهائية

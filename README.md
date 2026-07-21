@@ -6,6 +6,11 @@
 
 ## محتويات الريبو
 - قرارات التصميم والمكتبة
-- قالب صفحة اليوم النهائي
+- قالب صفحة اليوم النهائي + CSS (`styles/forest-mist.css`)
 - مكتبة الوصفات (243)
-- `Diet.html` + سكربتات البناء/الطباعة + CSS
+- `book/export/Diet.html` + `publish/rebuild_forest_mist.py`
+
+## إعادة البناء
+```bash
+python3 publish/rebuild_forest_mist.py
+```
