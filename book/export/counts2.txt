@@ -1,0 +1,58 @@
+COUNTS
+recipe-card articles (data-component): 40
+recipe-card articles (class): 93
+touch-recipe articles: 93
+non-touch recipe-card articles: 0
+meal-day sections: 56
+steps-detailed li: 360
+legacy-recipe-anchor: 91
+week-index-row: 8
+week-day-link: 64
+
+NON-TOUCH RECIPE IDS
+
+FUSHA/BORDERLINE IN STEPS (top 30)
+   48  اخلط
+   24  قلّب
+   20  سخّن
+   19  على نار
+   17  بعدها
+   10  اخبز
+   10  قطّع
+    9  نار متوسطة
+    7  اشوي
+    6  صب
+    5  سخن
+    4  في الفرن
+    3  اسلق
+    3  يفضل
+    1  يرش
+    1  نار عالية
+
+EGYPTIAN MARKERS IN STEPS (top 15)
+   56  لحد
+   28  حط
+   26  نزّل/انزل
+   24  ضيف
+   19  قدّم
+   14  كويس
+   13  عشان
+    9  اعمل
+    7  مش
+    5  سيب
+    4  ادخلها
+    1  هتكون
+
+ZERO-COUNT USER FUSHA PATTERNS
+  قم ب: 0
+  يجب: 0
+  ثم: 0
+  ضع: 0
+  اتركه: 0
+  اغسل: 0
+  استخدم: 0
+  يمكنك: 0
+  احرص: 0
+  تأكد: 0
+  بعد ذلك: 0
+  في البداية: 0

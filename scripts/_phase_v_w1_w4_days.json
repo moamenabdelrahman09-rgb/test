@@ -1,0 +1,130 @@
+{
+  "library": "v1.1",
+  "days": [
+    {"w":1,"d":1,"label":"مكتب · دجاج","emergency":false,"cheat":false,"note":null,"protein":"Chicken/Dairy","carb":"Rice","office":true,"meals":[
+      ["brk","BRK-001","BRK-009"],["snk_am","SNK-001","SNK-029"],["lun","LUN-001","LUN-037",true],
+      ["snk_pm","SNK-002","SNK-011"],["din","DIN-017","DIN-001"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1950,"p":186},
+    {"w":1,"d":2,"label":"تونة · رومي","emergency":false,"cheat":false,"note":null,"protein":"Egg/Fish/Turkey","carb":"Rice","office":true,"meals":[
+      ["brk","BRK-004","BRK-013"],["snk_am","SNK-013","PRD-008"],["lun","LUN-016","LUN-038",true],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-039","DIN-026"],["snk_ev","SNK-007","SNK-018"]],
+      "kcal":1990,"p":182},
+    {"w":1,"d":3,"label":"طوارئ خفيف · منتصف الأسبوع","emergency":true,"cheat":false,
+      "note":"يوم أخف/طوارئ: إفطار وعشاء Emergency Meal — يمكن استبدال الغداء بـ LUN-040 عند ضيق الوقت.",
+      "protein":"Fish/Chicken","carb":"Rice/Burrito","office":true,"meals":[
+      ["brk","BRK-030","BRK-007"],["snk_am","SNK-007","SNK-019"],["lun","LUN-013","LUN-040",true],
+      ["snk_pm","SNK-012","SNK-030"],["din","DIN-040","DIN-021"],["snk_ev","SNK-009","SNK-020"]],
+      "kcal":1990,"p":186},
+    {"w":1,"d":4,"label":"شوفان ليلي · حلوى بروتين","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Chicken","carb":"Rice/Broccoli","office":true,"meals":[
+      ["brk","BRK-003","BRK-018"],["snk_am","SNK-007","SNK-010"],["lun","LUN-037","LUN-012",true],
+      ["snk_pm","SNK-002","SNK-011"],["din","DIN-012","DIN-014"],["snk_ev","DST-034","DST-007"]],
+      "kcal":1995,"p":183},
+    {"w":1,"d":5,"label":"مكتب · تونة وحمص","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Fish/Chicken","carb":"Chickpeas","office":true,"meals":[
+      ["brk","BRK-009","BRK-001"],["snk_am","SNK-022","SNK-008"],["lun","LUN-003","LUN-034",true],
+      ["snk_pm","SNK-012","SNK-005"],["din","DIN-020","DIN-036"],["snk_ev","SNK-007","SNK-023"]],
+      "kcal":1950,"p":176},
+    {"w":1,"d":6,"label":"لحم · كفتة","emergency":false,"cheat":false,"note":null,"protein":"Turkey/Beef","carb":"Potato","office":false,"meals":[
+      ["brk","BRK-010","BRK-022"],["snk_am","SNK-013","SNK-004"],["lun","LUN-031","LUN-007",false],
+      ["snk_pm","SNK-002","SNK-014"],["din","DIN-005","DIN-019"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1980,"p":177},
+    {"w":1,"d":7,"label":"كينوا · بيستو","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken","carb":"Quinoa","office":true,"meals":[
+      ["brk","BRK-013","BRK-002"],["snk_am","SNK-001","SNK-029"],["lun","LUN-004","LUN-008",true],
+      ["snk_pm","SNK-002","SNK-011"],["din","DIN-027","DIN-017"],["snk_ev","SNK-007","SNK-018"]],
+      "kcal":1970,"p":176},
+
+    {"w":2,"d":1,"label":"لفة دجاج · مكتب","emergency":false,"cheat":false,"note":null,"protein":"Chicken/Fish","carb":"Low-carb evening","office":true,"meals":[
+      ["brk","BRK-011","BRK-026"],["snk_am","SNK-009","SNK-001"],["lun","LUN-009","LUN-025",true],
+      ["snk_pm","SNK-012","SNK-011"],["din","DIN-002","DIN-013"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1950,"p":184},
+    {"w":2,"d":2,"label":"شوفان · سلمون","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Turkey/Fish","carb":"Bread","office":true,"meals":[
+      ["brk","BRK-012","BRK-024"],["snk_am","SNK-013","SNK-005"],["lun","LUN-014","LUN-002",true],
+      ["snk_pm","SNK-012","PRD-001"],["din","DIN-007","DIN-034"],["snk_ev","SNK-008","SNK-020"]],
+      "kcal":1970,"p":186},
+    {"w":2,"d":3,"label":"طوارئ تونة أرز","emergency":true,"cheat":false,
+      "note":"منتصف الأسبوع طوارئ مكتبي: LUN-040 — جاهز من البقالة.",
+      "protein":"Fish/Chicken","carb":"Rice cup","office":true,"meals":[
+      ["brk","BRK-023","BRK-030"],["snk_am","SNK-013","SNK-005"],["lun","LUN-040","LUN-016",true],
+      ["snk_pm","SNK-012","SNK-027"],["din","DIN-029","DIN-014"],["snk_ev","SNK-007","SNK-018"]],
+      "kcal":1970,"p":184},
+    {"w":2,"d":4,"label":"بوريـتو بيض · تشيلي رومي","emergency":false,"cheat":false,"note":null,"protein":"Egg/Turkey/Fish","carb":"Rice","office":false,"meals":[
+      ["brk","BRK-017","BRK-015"],["snk_am","SNK-029","SNK-001"],["lun","LUN-019","LUN-033",false],
+      ["snk_pm","SNK-012","SNK-004"],["din","DIN-028","DIN-024"],["snk_ev","SNK-007","SNK-010"]],
+      "kcal":2050,"p":184},
+    {"w":2,"d":5,"label":"سموذي باول · فاهيتا","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Chicken/Turkey","carb":"Rice","office":false,"meals":[
+      ["brk","BRK-019","BRK-001"],["snk_am","SNK-001","SNK-029"],["lun","LUN-035","LUN-006",false],
+      ["snk_pm","SNK-007","SNK-010"],["din","DIN-003","DIN-039"],["snk_ev","ICE-001","ICE-003"]],
+      "kcal":1962,"p":178},
+    {"w":2,"d":6,"label":"قريش · بقري","emergency":false,"cheat":false,"note":null,"protein":"Cottage/Beef/Chicken","carb":"Rice","office":false,"meals":[
+      ["brk","BRK-005","BRK-025"],["snk_am","SNK-013","PRD-002"],["lun","LUN-007","LUN-031",false],
+      ["snk_pm","SNK-012","SNK-021"],["din","DIN-018","DIN-023"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":2020,"p":184},
+    {"w":2,"d":7,"label":"بروتين بوريدج · شاورما","emergency":false,"cheat":false,"note":null,"protein":"Whey/Chicken","carb":"Shawarma bowl","office":false,"meals":[
+      ["brk","BRK-024","BRK-012"],["snk_am","SNK-001","SNK-014"],["lun","LUN-006","LUN-039",false],
+      ["snk_pm","SNK-011","SNK-002"],["din","DIN-023","DIN-006"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1950,"p":178},
+
+    {"w":3,"d":1,"label":"أومليت · عدس","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken/Fish","carb":"Lentils","office":false,"meals":[
+      ["brk","BRK-002","BRK-014"],["snk_am","SNK-007","SNK-018"],["lun","LUN-008","LUN-023",false],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-034","DIN-015"],["snk_ev","SNK-009","SNK-022"]],
+      "kcal":2020,"p":180},
+    {"w":3,"d":2,"label":"تفاح قرفة · مكتب رومي","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Turkey/Chicken","carb":"Potato","office":true,"meals":[
+      ["brk","BRK-027","BRK-009"],["snk_am","PRD-001","SNK-013"],["lun","LUN-002","LUN-014",true],
+      ["snk_pm","SNK-012","SNK-011"],["din","DIN-022","DIN-008"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1952,"p":183},
+    {"w":3,"d":3,"label":"طوارئ · بوكس بروتين","emergency":true,"cheat":false,
+      "note":"سناك طوارئ احتياطي: SNK-030 في الدرج — يوم مرن للمكتب.",
+      "protein":"Dairy/Chicken","carb":"Protein box","office":true,"meals":[
+      ["brk","BRK-018","BRK-030"],["snk_am","SNK-009","SNK-030"],["lun","LUN-025","LUN-012",true],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-011","DIN-040"],["snk_ev","SNK-007","SNK-018"]],
+      "kcal":2030,"p":176},
+    {"w":3,"d":4,"label":"فرنش توست · سلمون","emergency":false,"cheat":false,"note":null,"protein":"Egg/Fish/Turkey","carb":"Sweet potato","office":false,"meals":[
+      ["brk","BRK-015","BRK-006"],["snk_am","SNK-029","SNK-001"],["lun","LUN-005","LUN-021",false],
+      ["snk_pm","SNK-012","SNK-013"],["din","DIN-026","DIN-033"],["snk_ev","SNK-014","SNK-018"]],
+      "kcal":1950,"p":185},
+    {"w":3,"d":5,"label":"أكواب بيض · باستا قمح","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken","carb":"Pasta","office":true,"meals":[
+      ["brk","BRK-020","BRK-010"],["snk_am","SNK-013","SNK-006"],["lun","LUN-010","LUN-027",true],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-008","DIN-030"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1980,"p":183},
+    {"w":3,"d":6,"label":"بان كيك · كاري","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken/Beef","carb":"Chickpea curry","office":false,"meals":[
+      ["brk","BRK-006","BRK-015"],["snk_am","SNK-004","SNK-003"],["lun","LUN-030","LUN-023",false],
+      ["snk_pm","SNK-011","SNK-002"],["din","DIN-019","DIN-005"],["snk_ev","SNK-001","SNK-020"]],
+      "kcal":1990,"p":186},
+    {"w":3,"d":7,"label":"بيضة عش · يخنة لحم","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken/Beef","carb":"Leftover chicken","office":true,"meals":[
+      ["brk","BRK-028","BRK-016"],["snk_am","SNK-013","PRD-008"],["lun","LUN-024","LUN-001",true],
+      ["snk_pm","SNK-012","SNK-027"],["din","DIN-031","DIN-019"],["snk_ev","SNK-007","SNK-023"]],
+      "kcal":2010,"p":175},
+
+    {"w":4,"d":1,"label":"شكشوكة · تونة باردة","emergency":false,"cheat":false,"note":null,"protein":"Egg/Fish","carb":"Pasta salad","office":true,"meals":[
+      ["brk","BRK-008","BRK-014"],["snk_am","SNK-013","SNK-029"],["lun","LUN-027","LUN-018",true],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-013","DIN-015"],["snk_ev","SNK-008","SNK-001"]],
+      "kcal":1960,"p":184},
+    {"w":4,"d":2,"label":"لابنة · تونة متوسطية","emergency":false,"cheat":false,"note":null,"protein":"Dairy/Fish/Chicken","carb":"Potato","office":true,"meals":[
+      ["brk","BRK-025","BRK-005"],["snk_am","SNK-006","SNK-005"],["lun","LUN-038","LUN-016",true],
+      ["snk_pm","SNK-012","SNK-011"],["din","DIN-029","DIN-036"],["snk_ev","SNK-008","DST-007"]],
+      "kcal":1960,"p":186},
+    {"w":4,"d":3,"label":"طوارئ مكتبي","emergency":true,"cheat":false,
+      "note":"يوم طوارئ أخف: BRK-030 — بديل غداء LUN-040 عند الحاجة.",
+      "protein":"Fish/Turkey/Chicken","carb":"Burger half-bun","office":true,"meals":[
+      ["brk","BRK-030","BRK-023"],["snk_am","SNK-007","SNK-026"],["lun","LUN-033","LUN-040",true],
+      ["snk_pm","SNK-012","SNK-030"],["din","DIN-038","DIN-040"],["snk_ev","SNK-009","SNK-022"]],
+      "kcal":1970,"p":180},
+    {"w":4,"d":4,"label":"أفوكادو بيض · سمك طماطم","emergency":false,"cheat":false,"note":null,"protein":"Egg/Chicken/Fish","carb":"Zucchini","office":false,"meals":[
+      ["brk","BRK-016","BRK-004"],["snk_am","SNK-013","SNK-027"],["lun","LUN-022","LUN-026",false],
+      ["snk_pm","SNK-012","SNK-002"],["din","DIN-015","DIN-002"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":1950,"p":176},
+    {"w":4,"d":5,"label":"كريب قريش · فلفل محشو","emergency":false,"cheat":false,"note":null,"protein":"Cottage/Chicken/Turkey","carb":"Stuffed pepper","office":false,"meals":[
+      ["brk","BRK-029","BRK-005"],["snk_am","SNK-013","SNK-001"],["lun","LUN-036","LUN-028",false],
+      ["snk_pm","SNK-012","SNK-006"],["din","DIN-033","DIN-026"],["snk_ev","SNK-007","ICE-003"]],
+      "kcal":1980,"p":181},
+    {"w":4,"d":6,"label":"هاش رومي · جمبري","emergency":false,"cheat":false,"note":null,"protein":"Turkey/Shrimp/Chicken","carb":"Rice","office":false,"meals":[
+      ["brk","BRK-022","BRK-010"],["snk_am","SNK-002","SNK-011"],["lun","LUN-011","LUN-021",false],
+      ["snk_pm","SNK-013","PRD-002"],["din","DIN-018","DIN-023"],["snk_ev","SNK-007","SNK-018"]],
+      "kcal":2030,"p":183},
+    {"w":4,"d":7,"label":"بقايا دجاج · وجبة مرنة اختيارية","emergency":false,"cheat":true,
+      "note":"اختياري: وجبة مرنة واحدة (غداء أو عشاء) وفق cheat-meal-strategy.md. إذا لم تُستخدم، التزم بماكروز اليوم.",
+      "protein":"Chicken","carb":"Peppers","office":false,"meals":[
+      ["brk","BRK-026","BRK-011"],["snk_am","SNK-001","SNK-008"],["lun","LUN-029","LUN-017",false],
+      ["snk_pm","SNK-002","SNK-011"],["din","DIN-014","DIN-029"],["snk_ev","SNK-007","SNK-019"]],
+      "kcal":2040,"p":186}
+  ]
+}

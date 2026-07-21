@@ -1,0 +1,662 @@
+/* Project Atlas — shared book styles
+   Source: DESIGN_SYSTEM.md — premium cookbook, not Excel/AI report */
+
+@import url("fonts.css"); /* self-hosted IBM Plex Sans Arabic — PDF embed */
+@import url("tokens.css");
+@import url("components.css");
+@import url("publication.css");
+@import url("phase2-reader.css");
+@import url("phase3-sample.css");
+@import url("digital-handbook.css"); /* approved digital system */
+@import url("premium-polish.css"); /* FINAL presentation polish — must load last */
+
+
+@page {
+  size: A4 portrait;
+  margin: var(--margin-top) var(--margin-right) var(--margin-bottom) var(--margin-left);
+
+  @bottom-center {
+    content: "دليل خسارة الدهون الذكي  ·  " counter(page);
+    font-family: var(--font-family);
+    font-size: var(--fs-caption);
+    color: var(--color-secondary-muted);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  direction: rtl;
+  background: var(--color-bg);
+  color: var(--color-secondary);
+  font-family: var(--font-family);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.book {
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 1.5rem 1.25rem 3rem;
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  background: var(--color-bg);
+}
+
+/* ——— Typography ——— */
+.book-title {
+  font-size: var(--fs-book-title);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-secondary);
+  margin: 0 0 var(--space-md);
+}
+
+.section-title {
+  font-size: var(--fs-section);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-primary-dark);
+  margin: 0 0 var(--space-sm);
+}
+
+.subsection-title {
+  font-size: var(--fs-subsection);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-secondary);
+  margin: var(--space-lg) 0 var(--space-sm);
+}
+
+p {
+  margin: 0 0 var(--space-md);
+  font-size: var(--fs-body);
+  color: var(--color-secondary);
+}
+
+.caption, figcaption, .meta {
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+  line-height: 1.5;
+}
+
+strong { font-weight: 600; }
+
+/* ——— Page header / footer (screen / HTML preview) ——— */
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.page-header .chapter-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+.page-header .chapter-title {
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--color-secondary-muted);
+  letter-spacing: 0.02em;
+}
+
+.page-footer {
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--color-line);
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+/* ——— Section / chapter cover (new page + hero) ——— */
+.section-divider {
+  page-break-before: always;
+  break-before: page;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: var(--space-2xl) 0;
+}
+
+.chapter-cover .chapter-hero {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: var(--space-lg);
+}
+
+.next-chapter {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--color-line);
+}
+
+.next-chapter a {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.section-divider .part-label {
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  color: var(--color-accent);
+  text-transform: none;
+  margin-bottom: var(--space-sm);
+}
+
+.section-divider .section-title {
+  font-size: var(--fs-book-title);
+  max-width: 14ch;
+}
+
+.section-divider .subtitle {
+  font-size: var(--fs-subsection);
+  font-weight: 400;
+  color: var(--color-secondary-muted);
+  margin: var(--space-md) 0 var(--space-lg);
+  max-width: 28ch;
+}
+
+.section-divider .graphic {
+  width: 56px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  border-radius: 999px;
+}
+
+/* ——— Tip boxes ——— */
+.tip-box {
+  border-radius: var(--radius);
+  padding: var(--space-md) var(--space-lg);
+  margin: var(--space-lg) 0;
+  border-right: 4px solid var(--color-primary);
+  background: var(--color-primary-soft);
+  break-inside: avoid;
+}
+
+.tip-box .tip-label {
+  display: block;
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: var(--space-xs);
+}
+
+.tip-box p:last-child { margin-bottom: 0; }
+
+.tip-box.meal-prep { border-right-color: var(--color-primary); background: var(--color-primary-soft); }
+.tip-box.shopping { border-right-color: var(--color-accent); background: var(--color-accent-soft); }
+.tip-box.shopping .tip-label { color: var(--color-accent-dark); }
+.tip-box.chef { border-right-color: var(--color-primary); background: var(--color-primary-soft); }
+.tip-box.practical { border-right-color: var(--color-primary); background: var(--color-primary-soft); }
+.tip-box.science { border-right-color: var(--color-primary-dark); background: var(--color-primary-soft); }
+.tip-box.learn-box {
+  border-right-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+.tip-box.learn-box .tip-label { color: var(--color-accent-dark); }
+.tip-box.warning {
+  border-right-color: var(--color-warning);
+  background: var(--color-warning-soft);
+}
+.tip-box.warning .tip-label { color: var(--color-warning); }
+
+.tip-box ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+}
+
+.tip-box li { margin-bottom: var(--space-xs); }
+
+
+/* ——— Recipe card ——— */
+.recipe-card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin: var(--space-xl) 0;
+  box-shadow: var(--shadow-soft);
+  break-inside: avoid;
+}
+
+.recipe-card .hero {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background: var(--color-secondary-soft);
+}
+
+.recipe-card .body {
+  padding: var(--space-lg) var(--space-lg) var(--space-xl);
+}
+
+.recipe-card .recipe-title {
+  font-size: var(--fs-subsection);
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin: 0 0 var(--space-xs);
+}
+
+.recipe-rating {
+  color: var(--color-accent);
+  letter-spacing: 0.12em;
+  font-size: var(--fs-caption);
+  margin: 0 0 var(--space-sm);
+}
+
+.recipe-desc {
+  margin: 0 0 var(--space-sm);
+  color: var(--color-secondary-muted);
+}
+
+.recipe-why {
+  margin: 0 0 var(--space-sm);
+}
+
+.recipe-meta-list {
+  margin: 0 0 var(--space-md);
+  padding-inline-start: 1.2rem;
+}
+
+.slot-why {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--fs-body);
+  color: var(--color-secondary);
+}
+
+
+.quick-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-lg);
+}
+
+.quick-facts .fact {
+  background: var(--color-secondary-soft);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm);
+  text-align: center;
+}
+
+.quick-facts .fact span {
+  display: block;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.quick-facts .fact strong {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: var(--fs-body);
+  color: var(--color-secondary);
+}
+
+.ingredients .state {
+  color: var(--color-secondary-muted);
+  font-size: var(--fs-caption);
+}
+
+.recipe-card .summary-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+
+.pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-dark);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+}
+
+.pill.accent {
+  background: var(--color-accent-soft);
+  color: var(--color-accent-dark);
+}
+
+.pill strong {
+  font-size: 1.05em;
+}
+
+.macro-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-lg);
+  padding: var(--space-md);
+  background: var(--color-primary-soft);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.macro-strip strong {
+  display: inline;
+  color: var(--color-primary-dark);
+  font-size: 1.05em;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.recipe-card h4 {
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin: var(--space-lg) 0 var(--space-sm);
+}
+
+.recipe-card ul, .recipe-card ol {
+  margin: 0 0 var(--space-md);
+  padding-inline-start: 1.25rem;
+}
+
+.recipe-card li {
+  margin-bottom: var(--space-xs);
+  font-size: var(--fs-body);
+}
+
+.nutrition-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-sm);
+  margin: var(--space-md) 0;
+}
+
+.nutrition-grid .cell {
+  text-align: center;
+  background: var(--color-secondary-soft);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-xs);
+}
+
+.nutrition-grid .cell span {
+  display: block;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.nutrition-grid .cell strong {
+  display: block;
+  font-size: var(--fs-body);
+  color: var(--color-secondary);
+  margin-top: 0.15rem;
+}
+
+/* ——— Food reference card ——— */
+.food-card {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: var(--space-lg);
+  align-items: start;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  margin: var(--space-lg) 0;
+  break-inside: avoid;
+}
+
+.food-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  background: var(--color-secondary-soft);
+}
+
+.food-card h3 {
+  font-size: var(--fs-subsection);
+  margin: 0 0 var(--space-xs);
+  color: var(--color-secondary);
+}
+
+.food-macros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: var(--space-sm) 0 var(--space-md);
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.food-macros strong { color: var(--color-secondary); }
+
+/* ——— Meal plan day ——— */
+.meal-day {
+  page-break-before: always;
+  break-before: page;
+  margin-bottom: var(--space-2xl);
+}
+
+.meal-day .day-title {
+  font-size: var(--fs-section);
+  color: var(--color-primary-dark);
+  margin: 0 0 var(--space-sm);
+}
+
+.day-goal {
+  color: var(--color-secondary-muted);
+  margin: 0 0 var(--space-md);
+  font-size: var(--fs-body);
+}
+
+.day-totals {
+  margin-bottom: var(--space-lg);
+}
+
+.water-goal {
+  margin: var(--space-sm) 0 0;
+}
+
+
+.meal-slot {
+  border-bottom: 1px solid var(--color-line);
+  padding: var(--space-md) 0;
+}
+
+.meal-slot:last-of-type { border-bottom: none; }
+
+.meal-slot .slot-name {
+  font-size: var(--fs-caption);
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.meal-slot .slot-meal {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  margin: 0 0 var(--space-xs);
+}
+
+.daily-summary {
+  margin-top: var(--space-lg);
+  background: var(--color-primary-soft);
+  border-radius: var(--radius);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.daily-summary h3 {
+  font-size: var(--fs-body);
+  margin: 0 0 var(--space-sm);
+  color: var(--color-primary-dark);
+}
+
+.daily-summary .stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-sm);
+  text-align: center;
+}
+
+.daily-summary .stats span {
+  display: block;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.daily-summary .stats strong {
+  font-size: var(--fs-body);
+}
+
+/* ——— Tables ——— */
+table.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-body);
+  margin: var(--space-lg) 0;
+}
+
+table.book-table th {
+  text-align: right;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 600;
+  padding: 0.65rem 0.75rem;
+}
+
+table.book-table td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--color-line);
+  color: var(--color-secondary);
+}
+
+table.book-table tbody tr:nth-child(even) {
+  background: var(--color-table-alt);
+}
+
+/* ——— Images ——— */
+img.book-photo {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+/* ——— TOC (page 2) ——— */
+.toc {
+  page-break-before: always;
+  break-before: page;
+}
+
+.toc .part {
+  margin: var(--space-xl) 0 var(--space-md);
+}
+
+.toc .part-name {
+  font-size: var(--fs-subsection);
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin: 0 0 var(--space-sm);
+}
+
+.toc .part-label-en {
+  font-size: var(--fs-caption);
+  color: var(--color-accent);
+  font-weight: 600;
+  display: block;
+  margin-bottom: var(--space-xs);
+}
+
+.toc ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px dotted var(--color-line);
+  font-size: var(--fs-body);
+}
+
+.toc a {
+  color: var(--color-secondary);
+  text-decoration: none;
+}
+
+.toc a:hover { color: var(--color-primary); }
+
+.toc .page-num {
+  color: var(--color-secondary-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ——— Mobile ——— */
+@media (max-width: 640px) {
+  body.book { padding: 1rem 0.9rem 2.5rem; }
+
+  .book-title { font-size: 32pt; }
+  .section-title { font-size: 22pt; }
+  .subsection-title { font-size: 16pt; }
+
+  .quick-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nutrition-grid,
+  .daily-summary .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+
+  .food-card {
+    grid-template-columns: 1fr;
+  }
+
+  .food-card img {
+    width: 100%;
+    height: 180px;
+  }
+}
+
+/* ——— Print ——— */
+@media print {
+  body.book {
+    max-width: none;
+    padding: 0;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .recipe-card,
+  .food-card,
+  .tip-box,
+  .meal-slot {
+    break-inside: avoid;
+  }
+
+  .section-divider,
+  .meal-day,
+  .toc {
+    break-before: page;
+  }
+}

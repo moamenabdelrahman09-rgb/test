@@ -1,0 +1,506 @@
+/* Phase 3 — Typography-first cookbook (NO food photography / NO hero frames) */
+
+/* Kill any leftover image/hero chrome from earlier phases */
+.recipe-card .hero,
+.recipe-card .hero-placeholder,
+.chapter-hero,
+.chapter-hero.hero-placeholder,
+.cover-page .cover-hero-img {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  aspect-ratio: auto !important;
+}
+
+/* ——— Cover: typography-first ——— */
+.cover-page .cover-hero {
+  min-height: min(88vh, 780px);
+  background:
+    radial-gradient(100% 70% at 100% 0%, rgba(31, 122, 77, 0.35), transparent 55%),
+    linear-gradient(165deg, #0f3d28 0%, #1f7a4d 45%, #1a1a1a 100%);
+  border-radius: calc(var(--radius) + 4px);
+  box-shadow: 0 20px 48px rgba(15, 61, 40, 0.2);
+}
+
+.cover-page .cover-overlay {
+  position: relative;
+  min-height: min(88vh, 780px);
+  justify-content: center;
+  padding: clamp(2.5rem, 7vw, 4.5rem);
+  background: linear-gradient(180deg, transparent 20%, rgba(0, 0, 0, 0.25) 100%);
+}
+
+.cover-page .cover-title {
+  font-size: clamp(2.2rem, 5.5vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  max-width: 12ch;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.cover-page .cover-subtitle {
+  font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 28ch;
+  margin-top: var(--space-sm);
+}
+
+.cover-page .cover-personal {
+  display: inline-flex;
+  align-self: flex-start;
+  margin-top: var(--space-lg);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(230, 122, 31, 0.28);
+  border: 1px solid rgba(255, 215, 176, 0.55);
+  color: #ffe4c4;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+}
+
+.cover-page .cover-blurb {
+  margin-top: var(--space-xl);
+  max-width: 34ch;
+  font-size: var(--fs-body);
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ——— Chapter openings (type only) ——— */
+.chapter-page > .chapter-cover,
+.typography-chapter > .chapter-cover {
+  margin: 0 0 var(--space-xl);
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+  border-bottom: 2px solid var(--color-primary-soft);
+  background: transparent;
+  border-radius: 0;
+}
+
+.chapter-page .section-title {
+  font-size: clamp(1.75rem, 3.8vw, 2.25rem);
+  color: var(--color-primary-dark);
+  margin: 0 0 var(--space-sm);
+  line-height: 1.25;
+}
+
+.chapter-page .subtitle {
+  font-size: 1.05rem;
+  color: var(--color-secondary-muted);
+  max-width: 40ch;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.chapter-page .chapter-main {
+  padding-inline: var(--space-xs);
+}
+
+/* ——— Recipe cards: text-based premium ——— */
+.recipe-card.typography-card,
+.recipe-card {
+  border: 1px solid #e2ebe5;
+  border-radius: 18px;
+  background: #fbfdfc;
+  box-shadow: 0 10px 30px rgba(31, 122, 77, 0.06);
+  overflow: hidden;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin: var(--space-xl) 0;
+}
+
+.recipe-card .body {
+  padding: 1.5rem 1.5rem 1.65rem;
+}
+
+.recipe-card-header {
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.recipe-card .recipe-title {
+  font-size: clamp(1.45rem, 2.8vw, 1.85rem);
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin: 0 0 0.35rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.recipe-id-subtle {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  color: #a3a3a3;
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-family);
+  unicode-bidi: isolate;
+}
+
+.recipe-card .recipe-desc {
+  margin: 0 0 var(--space-md);
+  color: var(--color-secondary-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  max-width: 42ch;
+}
+
+/* Feature badges */
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 var(--space-sm);
+}
+
+.badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 4.8rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(44, 44, 44, 0.04);
+}
+
+.badge-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-secondary-muted);
+  margin-bottom: 0.15rem;
+}
+
+.badge strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.badge-kcal {
+  background: var(--color-primary-soft);
+  border-color: #d5eadf;
+}
+.badge-kcal strong { color: var(--color-primary-dark); }
+
+.badge-protein {
+  background: #eef6ff;
+  border-color: #d5e6f8;
+}
+.badge-protein strong { color: #1d4f8c; }
+
+.badge-time {
+  background: var(--color-accent-soft);
+  border-color: #f3ddc4;
+}
+.badge-time strong { color: var(--color-accent-dark); }
+
+.badge-diff {
+  background: var(--color-secondary-soft);
+  border-color: #e6e6e6;
+}
+
+.recipe-meta-line {
+  margin: 0;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.recipe-card code,
+.meal-slot code {
+  font-family: var(--font-family);
+  background: transparent;
+  color: inherit;
+}
+
+/* Nutrition strip */
+.recipe-card .macro-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin: 0 0 var(--space-lg);
+  padding: 0.9rem 0.7rem;
+  border-radius: 14px;
+  background: #24352c;
+  color: #fff;
+  direction: rtl;
+}
+
+.recipe-card .macro-strip span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.7rem;
+  opacity: 0.9;
+  text-align: center;
+}
+
+.recipe-card .macro-strip strong {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.recipe-card .pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 var(--space-md);
+}
+
+.recipe-card .pill {
+  background: #fff;
+  color: var(--color-primary-dark);
+  border: 1px solid #d7ebdf;
+  border-radius: 999px;
+  padding: 0.22rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.recipe-card h4 {
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary-dark);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.recipe-card ol.steps li {
+  margin-bottom: 0.6rem;
+  line-height: 1.7;
+}
+
+.recipe-card .card-band {
+  margin-top: var(--space-md);
+  padding: 0.75rem 0.9rem;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+}
+
+.recipe-card .card-band h4 {
+  margin: 0 0 0.3rem;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.recipe-card .card-band p {
+  margin: 0;
+  font-size: var(--fs-caption);
+  line-height: 1.6;
+}
+
+.recipe-card .quick-facts { display: none; } /* replaced by badge-row */
+
+/* ——— Meal day: name-first ——— */
+.meal-day {
+  border: 1px solid #e2ebe5;
+  border-radius: 18px;
+  padding: 1.4rem 1.35rem;
+  background: #fbfdfc;
+  box-shadow: 0 8px 24px rgba(31, 122, 77, 0.05);
+}
+
+.meal-day .day-title {
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  color: var(--color-primary-dark);
+}
+
+.meal-day .macro-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0 0 var(--space-lg);
+  padding: 0;
+  background: transparent;
+  direction: rtl;
+}
+
+.meal-day .macro-strip span {
+  background: #fff;
+  border: 1px solid #d7ebdf;
+  border-radius: 12px;
+  padding: 0.7rem 0.5rem;
+  text-align: center;
+  font-size: var(--fs-caption);
+  color: var(--color-secondary-muted);
+}
+
+.meal-day .macro-strip strong {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--color-primary-dark);
+  font-size: 1.1rem;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.meal-day .meal-slot {
+  padding: 0.95rem 1.05rem;
+  margin-bottom: 0.55rem;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: #fff;
+}
+
+.meal-day .slot-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-accent-dark);
+  margin-bottom: 0.35rem;
+  letter-spacing: 0.02em;
+}
+
+.meal-day .recipe-name-link {
+  color: var(--color-secondary);
+  font-size: 1.12rem;
+  font-weight: 700;
+  text-decoration: none;
+  line-height: 1.4;
+}
+
+.meal-day .recipe-name-link:hover {
+  color: var(--color-primary-dark);
+}
+
+.meal-day .slot-id-line {
+  margin: 0.25rem 0 0;
+  font-size: 0.72rem;
+  color: #a3a3a3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+}
+
+.meal-day table.day-totals { display: none; }
+
+/* ——— Tip / table polish ——— */
+.tip-box,
+.warning-box {
+  border-radius: 14px;
+  margin: var(--space-lg) 0;
+}
+
+table.book-table {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+}
+
+table.book-table thead th {
+  background: var(--color-primary);
+  color: #fff;
+  text-align: right;
+  padding: 0.7rem 0.85rem;
+}
+
+table.book-table tbody td {
+  text-align: right;
+  padding: 0.65rem 0.85rem;
+}
+
+/* ——— Print / Paged.js ——— */
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 20mm 16mm;
+
+  @bottom-center {
+    content: "دليل خسارة الدهون الذكي  ·  " counter(page);
+    font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+    font-size: 9pt;
+    color: #5a5a5a;
+  }
+}
+
+.cover-page {
+  page: cover;
+  break-after: page;
+}
+
+@page cover {
+  margin: 12mm;
+  @bottom-center { content: none; }
+}
+
+.part-divider-page {
+  break-before: page;
+  break-after: page;
+}
+
+.chapter-page,
+.meal-day,
+.shopping-list,
+.toc {
+  break-before: page;
+}
+
+.chapter-page .section-title,
+.recipe-card .recipe-title,
+.meal-day .day-title,
+.chapter-page .subsection-title {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.chapter-page .subsection-title + *,
+.tip-box,
+.warning-box {
+  break-before: avoid;
+  page-break-before: avoid;
+}
+
+.recipe-card,
+.meal-day .meal-slot,
+.tip-box,
+table.book-table {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+body.sample-publication {
+  max-width: none;
+  padding: 0;
+}
+
+.sample-screen-note { display: none; }
+
+@media screen {
+  body.sample-publication {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 1.25rem 1.25rem 3rem;
+  }
+  .sample-screen-note {
+    display: block;
+    margin: 0 0 1.5rem;
+    padding: 0.75rem 1rem;
+    background: #fff4e9;
+    border: 1px solid #e67a1f;
+    border-radius: 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .recipe-card .macro-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .meal-day .macro-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .badge-row {
+    gap: 0.4rem;
+  }
+}

@@ -1,0 +1,25 @@
+# Recipe metadata template — INGREDIENT_TAGS.md §16
+# Attach to every recipe. Tags must exist in INGREDIENT_TAGS.md only.
+
+Recipe ID: CAT-NNN
+Title: ""
+Arabic Title: ""
+
+Ingredients: []   # list of { id: CH001, grams: 250 }
+
+Tags:
+  # Required
+  - Breakfast          # meal-use
+  - Easy               # difficulty
+  - Moderate Cost      # cost
+  - Saudi Available    # availability
+  - Stovetop           # cooking-method
+  - Core Recipe        # recipe-role
+  # Main-meal extras
+  - Chicken            # primary protein-source (exactly one)
+  - Tortilla           # carb-source if applicable
+  - High Protein
+  - Contains Eggs      # allergens as needed
+  # Optional useful
+  - Office Friendly
+  - Protein Target Support

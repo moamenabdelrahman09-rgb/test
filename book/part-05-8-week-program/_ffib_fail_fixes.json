@@ -1,0 +1,250 @@
+[
+  {
+    "wd": "W01-D03",
+    "old": [
+      "SNK-007",
+      "SNK-012",
+      "SNK-017"
+    ],
+    "neu": [
+      "SNK-010",
+      "SNK-012",
+      "SNK-017"
+    ],
+    "newSlots": [
+      "BRK-030",
+      "SNK-010",
+      "LUN-013",
+      "SNK-012",
+      "DIN-007",
+      "SNK-017"
+    ],
+    "F": 61,
+    "Fib": 33,
+    "kcal": 2040,
+    "P": 182,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-040",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W01-D05",
+    "old": [
+      "SNK-022",
+      "SNK-018",
+      "PRD-011"
+    ],
+    "neu": [
+      "SNK-008",
+      "SNK-018",
+      "PRD-011"
+    ],
+    "newSlots": [
+      "BRK-009",
+      "SNK-008",
+      "LUN-003",
+      "SNK-018",
+      "DIN-007",
+      "PRD-011"
+    ],
+    "F": 57,
+    "Fib": 27,
+    "kcal": 1989,
+    "P": 175,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-020",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W02-D03",
+    "old": [
+      "SNK-015",
+      "SNK-012",
+      "SNK-017"
+    ],
+    "neu": [
+      "DST-005",
+      "SNK-012",
+      "SNK-017"
+    ],
+    "newSlots": [
+      "BRK-023",
+      "DST-005",
+      "LUN-040",
+      "SNK-012",
+      "DIN-007",
+      "SNK-017"
+    ],
+    "F": 61,
+    "Fib": 26,
+    "kcal": 2021,
+    "P": 176,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-029",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W04-D04",
+    "old": [
+      "SNK-022",
+      "SNK-017",
+      "SNK-012"
+    ],
+    "neu": [
+      "SNK-017",
+      "SNK-017",
+      "SNK-012"
+    ],
+    "newSlots": [
+      "BRK-023",
+      "SNK-017",
+      "LUN-021",
+      "SNK-017",
+      "DIN-007",
+      "SNK-012"
+    ],
+    "F": 60,
+    "Fib": 28,
+    "kcal": 2010,
+    "P": 180,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-015",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W04-D07",
+    "old": [
+      "SNK-012",
+      "SNK-017",
+      "SNK-010"
+    ],
+    "neu": [
+      "SNK-012",
+      "DST-005",
+      "SNK-010"
+    ],
+    "newSlots": [
+      "BRK-026",
+      "SNK-012",
+      "LUN-040",
+      "DST-005",
+      "DIN-039",
+      "SNK-010"
+    ],
+    "F": 57,
+    "Fib": 28,
+    "kcal": 2001,
+    "P": 178,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-014",
+      "DIN-039"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W05-D01",
+    "old": [
+      "PRD-001",
+      "SNK-017",
+      "SNK-015"
+    ],
+    "neu": [
+      "SNK-013",
+      "SNK-017",
+      "SNK-015"
+    ],
+    "newSlots": [
+      "BRK-006",
+      "SNK-013",
+      "LUN-016",
+      "SNK-017",
+      "DIN-007",
+      "SNK-015"
+    ],
+    "F": 63,
+    "Fib": 26,
+    "kcal": 2020,
+    "P": 179,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-013",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W06-D05",
+    "old": [
+      "SNK-007",
+      "SNK-022",
+      "PRD-001"
+    ],
+    "neu": [
+      "SNK-007",
+      "SNK-015",
+      "PRD-001"
+    ],
+    "newSlots": [
+      "BRK-019",
+      "SNK-007",
+      "LUN-027",
+      "SNK-015",
+      "DIN-007",
+      "PRD-001"
+    ],
+    "F": 59,
+    "Fib": 32,
+    "kcal": 2042,
+    "P": 175,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-023",
+      "DIN-007"
+    ],
+    "fail": false
+  },
+  {
+    "wd": "W07-D03",
+    "old": [
+      "SNK-022",
+      "SNK-017",
+      "SNK-015"
+    ],
+    "neu": [
+      "DST-005",
+      "SNK-017",
+      "SNK-015"
+    ],
+    "newSlots": [
+      "BRK-026",
+      "DST-005",
+      "LUN-040",
+      "SNK-017",
+      "DIN-039",
+      "SNK-015"
+    ],
+    "F": 59,
+    "Fib": 30,
+    "kcal": 1981,
+    "P": 175,
+    "tag": "meal1+snk1",
+    "changedMeal": [
+      "DIN-001",
+      "DIN-039"
+    ],
+    "fail": false
+  }
+]

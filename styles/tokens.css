@@ -1,0 +1,56 @@
+/* Project Atlas — Design tokens (locked from DESIGN_SYSTEM.md)
+   Do not invent new colors or type scales per page. */
+
+:root {
+  /* Color palette */
+  --color-primary: #1f7a4d;      /* Green */
+  --color-primary-soft: #e8f5ee;
+  --color-primary-dark: #155c39;
+
+  --color-secondary: #2c2c2c;    /* Dark Gray */
+  --color-secondary-muted: #5a5a5a;
+  --color-secondary-soft: #f3f3f3;
+
+  --color-accent: #e67a1f;       /* Orange */
+  --color-accent-soft: #fff4e9;
+  --color-accent-dark: #c45f0d;
+
+  --color-bg: #ffffff;           /* White */
+  --color-line: #e5e5e5;
+  --color-table-alt: #f7faf8;
+
+  /* Warning tip */
+  --color-warning: #b45309;
+  --color-warning-soft: #fff7ed;
+
+  /* Typography — one Arabic family (self-hosted in fonts.css) */
+  --font-family: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+
+  /* Type scale (print-first pt → rem @ 16px root ≈ 12pt body) */
+  --fs-book-title: 44pt;   /* 40–48 */
+  --fs-section: 28pt;      /* 26–30 */
+  --fs-subsection: 20pt;   /* 18–22 */
+  --fs-body: 11.5pt;       /* 11–12 */
+  --fs-caption: 9.5pt;     /* 9–10 */
+
+  /* Spacing — breathe (Phase VI publication polish) */
+  --space-xs: 0.4rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.2rem;
+  --space-lg: 1.9rem;
+  --space-xl: 3rem;
+  --space-2xl: 4.5rem;
+
+  /* Cards */
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow-soft: 0 1px 0 rgba(44, 44, 44, 0.04);
+
+  /* Page (A4) */
+  --page-width: 210mm;
+  --page-height: 297mm;
+  --margin-top: 20mm;
+  --margin-bottom: 20mm;
+  --margin-left: 18mm;
+  --margin-right: 18mm;
+}

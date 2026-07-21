@@ -1,0 +1,1586 @@
+/* FINAL Premium Polish — presentation only.
+   Same approved design language. No new layouts. */
+
+/* ——— 1. Typography ——— */
+html {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.book.digital-handbook,
+body.book.composed-manuscript,
+body.book.sample-publication {
+  font-family: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif !important;
+  font-feature-settings: "kern" 1;
+  letter-spacing: 0;
+}
+
+body.digital-handbook *,
+body.composed-manuscript *,
+body.sample-publication * {
+  font-family: inherit;
+}
+
+/* Normalize weights — IBM Plex has 400/500/600/700 only */
+.recipe-card .recipe-title,
+.meal-day .day-title,
+.meal-day .recipe-name-link,
+.chapter-page .section-title,
+.badge strong,
+.ingredients-table td:last-child,
+.meal-group-label,
+.meal-day .meal-slot .slot-name {
+  font-weight: 700 !important;
+}
+
+.badge-label,
+.tip-box .tip-label,
+.warning-box .tip-label,
+.day-chip,
+.recipe-card h4,
+.card-band h4 {
+  font-weight: 600 !important;
+}
+
+/* ——— 2. Visual rhythm ——— */
+body.book.digital-handbook main#manuscript > *,
+body.book.composed-manuscript main#manuscript > *,
+body.book.sample-publication main#manuscript > * {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+body.digital-handbook main#manuscript > :first-child,
+body.composed-manuscript main#manuscript > :first-child {
+  margin-top: 0;
+}
+
+/* Kill leftover large breathing from older layers */
+.digital-handbook .chapter-page,
+.composed-manuscript .chapter-page,
+.sample-publication .chapter-page {
+  margin: 0.55rem 0 !important;
+  padding: 0.8rem 0.95rem !important;
+}
+
+.digital-handbook .chapter-page > .chapter-cover,
+.composed-manuscript .chapter-page > .chapter-cover {
+  margin-bottom: 0.45rem !important;
+  padding-bottom: 0.4rem !important;
+}
+
+.digital-handbook hr.section-rule,
+.composed-manuscript hr.section-rule {
+  margin: 0.4rem 0 !important;
+}
+
+.digital-handbook .chapter-page .subsection-title,
+.composed-manuscript .chapter-page .subsection-title {
+  margin: 0.65rem 0 0.28rem !important;
+}
+
+.digital-handbook .chapter-page .chapter-main p,
+.composed-manuscript .chapter-page .chapter-main p {
+  margin: 0 0 0.4rem !important;
+  line-height: 1.55 !important;
+}
+
+.digital-handbook .tip-box,
+.digital-handbook .warning-box,
+.composed-manuscript .tip-box,
+.composed-manuscript .warning-box {
+  margin: 0.45rem 0 !important;
+  padding: 0.55rem 0.7rem !important;
+}
+
+.digital-handbook .part-divider-page,
+.composed-manuscript .part-divider-page {
+  margin: 0.7rem 0 !important;
+  padding: 0.8rem 0.9rem !important;
+}
+
+/* Cover — quieter polish (same structure) */
+.digital-handbook .cover-page,
+.composed-manuscript .cover-page {
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.digital-handbook .cover-page .cover-hero,
+.digital-handbook .cover-page .cover-overlay,
+.composed-manuscript .cover-page .cover-hero,
+.composed-manuscript .cover-page .cover-overlay {
+  min-height: 38vh !important;
+}
+
+/* Funny cover art — enable image that phase3 previously hid */
+.digital-handbook .cover-page.cover-with-art .cover-hero,
+.composed-manuscript .cover-page.cover-with-art .cover-hero {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 0 !important;
+  background: #0f3d28;
+  overflow: hidden;
+}
+
+.digital-handbook .cover-page.cover-with-art .cover-hero-img,
+.composed-manuscript .cover-page.cover-with-art .cover-hero-img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 52vh !important;
+  object-fit: cover !important;
+  object-position: center 35% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  aspect-ratio: 16 / 9 !important;
+}
+
+.digital-handbook .cover-page.cover-with-art .cover-overlay,
+.composed-manuscript .cover-page.cover-with-art .cover-overlay {
+  position: relative !important;
+  min-height: 0 !important;
+  justify-content: flex-start !important;
+  padding: 1.35rem 1.5rem 1.75rem !important;
+  background: linear-gradient(180deg, #0f3d28 0%, #1a5c3a 55%, #12281c 100%) !important;
+}
+
+.digital-handbook .cover-page.cover-with-art .cover-title,
+.composed-manuscript .cover-page.cover-with-art .cover-title {
+  max-width: 16ch;
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+}
+
+.digital-handbook .cover-page.cover-with-art .cover-subtitle,
+.composed-manuscript .cover-page.cover-with-art .cover-subtitle {
+  max-width: 28ch;
+  font-size: clamp(1rem, 2.2vw, 1.25rem);
+  color: #ffe4c4;
+}
+
+.digital-handbook .cover-page.cover-with-art .cover-blurb,
+.composed-manuscript .cover-page.cover-with-art .cover-blurb {
+  max-width: 40ch;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.digital-handbook .cover-page .cover-title,
+.composed-manuscript .cover-page .cover-title {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.digital-handbook .cover-page .cover-subtitle,
+.composed-manuscript .cover-page .cover-subtitle {
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+.digital-handbook .cover-page .cover-blurb,
+.composed-manuscript .cover-page .cover-blurb {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  max-width: 36ch;
+}
+
+/* Cover print rules live in the main @media print block below */
+
+/* ——— 3. Recipe cards — readability first (single column) ——— */
+.digital-handbook .recipe-library-grid,
+.composed-manuscript .recipe-library-grid,
+.digital-handbook .page-cards,
+.composed-manuscript .page-cards {
+  grid-template-columns: 1fr !important;
+  gap: 1.35rem !important;
+  margin: 0.85rem 0 1.25rem !important;
+}
+
+.digital-handbook .recipe-card,
+.composed-manuscript .recipe-card,
+.sample-publication .recipe-card {
+  border: 1px solid #e8eae9 !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03) !important;
+}
+
+.digital-handbook .recipe-card .body,
+.composed-manuscript .recipe-card .body {
+  padding: 0.85rem 0.95rem 1rem !important;
+}
+
+.digital-handbook .recipe-card .recipe-title,
+.composed-manuscript .recipe-card .recipe-title {
+  font-size: 1.22rem !important;
+  line-height: 1.35 !important;
+  margin: 0 0 0.35rem !important;
+  color: #141414 !important;
+}
+
+.digital-handbook .recipe-card .recipe-desc,
+.composed-manuscript .recipe-card .recipe-desc {
+  font-size: 0.9rem !important;
+  color: #6a6a6a !important;
+  margin: 0 0 0.65rem !important;
+  line-height: 1.55 !important;
+}
+
+.digital-handbook .recipe-facts,
+.composed-manuscript .recipe-facts {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0.28rem !important;
+  margin: 0.35rem 0 0.5rem !important;
+}
+
+.digital-handbook .recipe-facts .fact,
+.composed-manuscript .recipe-facts .fact {
+  background: #f7f8fa !important;
+  border: 1px solid #eef0f2 !important;
+  border-radius: 8px !important;
+  padding: 0.28rem 0.2rem !important;
+  text-align: center;
+  min-height: 0 !important;
+}
+
+.digital-handbook .recipe-facts .fact-label,
+.composed-manuscript .recipe-facts .fact-label {
+  display: block;
+  font-size: 0.62rem !important;
+  font-weight: 600;
+  color: #8a8a8a !important;
+  line-height: 1.2;
+}
+
+.digital-handbook .recipe-facts .fact strong,
+.composed-manuscript .recipe-facts .fact strong {
+  display: block;
+  font-size: 0.82rem !important;
+  font-weight: 700 !important;
+  color: #222 !important;
+  margin-top: 0.06rem;
+  line-height: 1.25;
+}
+
+.digital-handbook .recipe-card .equipment,
+.composed-manuscript .recipe-card .equipment {
+  display: block !important;
+  margin: 0 0 0.45rem !important;
+  padding: 0.28rem 0.5rem !important;
+  background: #fafafa !important;
+  border-radius: 6px !important;
+  font-size: 0.82rem !important;
+  line-height: 1.4 !important;
+  color: #444 !important;
+}
+
+.digital-handbook .recipe-card .steps-intro,
+.composed-manuscript .recipe-card .steps-intro {
+  font-size: 0.9rem !important;
+  line-height: 1.55 !important;
+  color: #555 !important;
+  margin: 0.1rem 0 0.6rem !important;
+}
+
+/* Badges — identical across all cards */
+.digital-handbook .badge-row,
+.composed-manuscript .badge-row {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 0.28rem !important;
+  margin: 0 0 0.45rem !important;
+}
+
+.digital-handbook .badge,
+.composed-manuscript .badge {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 2.55rem;
+  padding: 0.35rem 0.2rem !important;
+  border-radius: 10px !important;
+  background: #f6f7f9 !important;
+  border: 1px solid #eef0f2 !important;
+  box-shadow: none !important;
+}
+
+.digital-handbook .badge-label,
+.composed-manuscript .badge-label {
+  font-size: 0.58rem !important;
+  color: #8a8a8a !important;
+  line-height: 1.2;
+}
+
+.digital-handbook .badge strong,
+.composed-manuscript .badge strong {
+  font-size: 0.86rem !important;
+  line-height: 1.2;
+  margin-top: 0.08rem;
+}
+
+.digital-handbook .badge-kcal,
+.composed-manuscript .badge-kcal {
+  background: #eef7f2 !important;
+  border-color: #d9ebe1 !important;
+}
+.digital-handbook .badge-kcal strong,
+.composed-manuscript .badge-kcal strong { color: #155c39 !important; }
+
+.digital-handbook .badge-protein,
+.composed-manuscript .badge-protein {
+  background: #eef4fc !important;
+  border-color: #dce8f7 !important;
+}
+.digital-handbook .badge-protein strong,
+.composed-manuscript .badge-protein strong { color: #1d4f8c !important; }
+
+.digital-handbook .badge-time,
+.composed-manuscript .badge-time,
+.digital-handbook .badge-diff,
+.composed-manuscript .badge-diff {
+  background: #f6f7f9 !important;
+}
+
+/* Nutrition strip — shared language */
+.digital-handbook .recipe-card .macro-strip,
+.composed-manuscript .recipe-card .macro-strip {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  background: #f0f7f3 !important;
+  border: 1px solid #d9ebe1 !important;
+  border-radius: 8px !important;
+  margin: 0 0 0.45rem !important;
+  padding: 0.32rem 0.25rem !important;
+  gap: 0.15rem !important;
+}
+
+.digital-handbook .recipe-card .macro-strip span,
+.composed-manuscript .recipe-card .macro-strip span {
+  text-align: center;
+  font-size: 0.62rem !important;
+  color: #5a6b61 !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0 !important;
+  line-height: 1.25;
+}
+
+.digital-handbook .recipe-card .macro-strip strong,
+.composed-manuscript .recipe-card .macro-strip strong {
+  display: block;
+  font-size: 0.84rem !important;
+  color: #155c39 !important;
+  margin-top: 0.04rem;
+  font-weight: 700 !important;
+  line-height: 1.2;
+}
+
+/* Section labels inside cards */
+.digital-handbook .recipe-card h4,
+.composed-manuscript .recipe-card h4 {
+  font-size: 0.84rem !important;
+  color: #555 !important;
+  margin: 0.55rem 0 0.28rem !important;
+  padding-top: 0.4rem;
+  border-top: 1px solid #f0f0f0;
+  letter-spacing: 0.01em;
+}
+
+.digital-handbook .recipe-card h4:first-of-type,
+.composed-manuscript .recipe-card h4:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+/* Ingredient lines — بصل (40 جم) */
+.digital-handbook .ingredient-lines,
+.composed-manuscript .ingredient-lines,
+.sample-publication .ingredient-lines {
+  list-style: none !important;
+  margin: 0.1rem 0 0.25rem !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.digital-handbook .ingredient-lines li,
+.composed-manuscript .ingredient-lines li,
+.sample-publication .ingredient-lines li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.45rem;
+  background: #f7f8fa;
+  border-radius: 6px;
+  padding: 0.28rem 0.5rem;
+  font-size: 0.86rem;
+  margin: 0 !important;
+  line-height: 1.35;
+}
+
+.digital-handbook .ingredient-lines .ing-name,
+.composed-manuscript .ingredient-lines .ing-name {
+  color: #222;
+  font-weight: 500;
+}
+
+.digital-handbook .ingredient-lines .ing-qty,
+.composed-manuscript .ingredient-lines .ing-qty {
+  color: #155c39;
+  font-weight: 700;
+  white-space: nowrap;
+  direction: ltr;
+}
+
+.digital-handbook .ingredients-table tr,
+.composed-manuscript .ingredients-table tr {
+  background: #f7f8fa !important;
+  border-radius: 8px !important;
+  padding: 0.32rem 0.5rem !important;
+}
+
+.digital-handbook .ingredients-table td,
+.composed-manuscript .ingredients-table td {
+  font-size: 0.8rem !important;
+}
+
+.digital-handbook .ingredients-table td:last-child,
+.composed-manuscript .ingredients-table td:last-child {
+  color: #155c39 !important;
+  font-weight: 700 !important;
+}
+
+/* Steps — generous spacing for cook-along reading */
+.digital-handbook .recipe-card ol.steps,
+.composed-manuscript .recipe-card ol.steps {
+  padding-inline-start: 1.35rem !important;
+  margin: 0.25rem 0 0.75rem !important;
+}
+
+.digital-handbook .recipe-card ol.steps li,
+.composed-manuscript .recipe-card ol.steps li {
+  font-size: 0.96rem !important;
+  margin-bottom: 0.6rem !important;
+  line-height: 1.7 !important;
+  color: #333;
+}
+
+/* Tip / storage bands — consistent */
+.digital-handbook .recipe-card .card-band,
+.composed-manuscript .recipe-card .card-band {
+  background: #fafafa !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  padding: 0.45rem 0.55rem !important;
+  margin-top: 0.35rem !important;
+}
+
+.digital-handbook .recipe-card .card-band.tip-box.chef,
+.composed-manuscript .recipe-card .card-band.tip-box.chef {
+  background: #eef7f2 !important;
+  border-right: 3px solid #1f7a4d !important;
+}
+
+.digital-handbook .recipe-card .card-band h4,
+.composed-manuscript .recipe-card .card-band h4 {
+  border: 0 !important;
+  padding: 0 !important;
+  margin: 0 0 0.35rem !important;
+  font-size: 0.8rem !important;
+  color: #5a5a5a !important;
+}
+
+.digital-handbook .recipe-card .card-band p,
+.composed-manuscript .recipe-card .card-band p,
+.digital-handbook .recipe-card .card-band li,
+.composed-manuscript .recipe-card .card-band li {
+  font-size: 0.9rem !important;
+  color: #444 !important;
+  margin: 0 0 0.28rem !important;
+  line-height: 1.55 !important;
+}
+
+/* Chapter tip boxes — same family */
+.digital-handbook .tip-box,
+.composed-manuscript .tip-box,
+.digital-handbook .warning-box,
+.composed-manuscript .warning-box {
+  border-radius: 10px !important;
+  border-right-width: 3px !important;
+}
+
+/* ——— 4. PDF pagination (meal days · recipes · calories) ——— */
+@media print {
+  body.book.digital-handbook,
+  body.book.composed-manuscript,
+  body.book.sample-publication {
+    max-width: none !important;
+    padding: 0 !important;
+    background: #fff !important;
+    font-size: 10pt;
+  }
+
+  .sample-screen-note { display: none !important; }
+
+  .cover-page {
+    break-after: page !important;
+    page-break-after: always !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .cover-page.cover-with-art {
+    height: 265mm !important;
+    max-height: 265mm !important;
+  }
+
+  /* Fix: old rule forced 240mm on BOTH hero AND overlay → double page / misplaced text */
+  .cover-page .cover-hero,
+  .cover-page .cover-overlay {
+    border-radius: 0 !important;
+  }
+
+  .cover-page.cover-with-art .cover-hero {
+    display: flex !important;
+    flex-direction: column !important;
+    position: relative !important;
+    width: 100% !important;
+    height: 265mm !important;
+    min-height: 265mm !important;
+    max-height: 265mm !important;
+    justify-content: flex-start !important;
+    background: #0f3d28 !important;
+    overflow: hidden !important;
+  }
+
+  .cover-page.cover-with-art .cover-hero-img {
+    display: block !important;
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: 195mm !important;
+    max-height: 195mm !important;
+    min-height: 195mm !important;
+    object-fit: cover !important;
+    object-position: center 28% !important;
+    opacity: 1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    aspect-ratio: auto !important;
+    flex: 0 0 195mm !important;
+  }
+
+  .cover-page.cover-with-art .cover-overlay {
+    position: relative !important;
+    inset: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+    flex: 1 1 auto !important;
+    width: 100% !important;
+    min-height: 55mm !important;
+    height: auto !important;
+    padding: 8mm 10mm !important;
+    background: linear-gradient(180deg, #0f3d28 0%, #1a5c3a 60%, #12281c 100%) !important;
+    color: #fff !important;
+  }
+
+  .cover-page.cover-with-art .cover-title {
+    max-width: 22ch !important;
+    width: auto !important;
+    font-size: 22pt !important;
+    line-height: 1.4 !important;
+    margin: 0 0 5mm !important;
+    color: #fff !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  .cover-page.cover-with-art .cover-subtitle {
+    max-width: 24ch !important;
+    width: auto !important;
+    font-size: 14pt !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    color: #ffe4c4 !important;
+    opacity: 1 !important;
+    text-align: center !important;
+  }
+
+  .cover-page.cover-with-art .cover-personal,
+  .cover-page.cover-with-art .cover-blurb {
+    display: none !important;
+  }
+
+  .part-divider-page {
+    break-before: page !important;
+    page-break-before: always !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+    box-shadow: none !important;
+  }
+
+  /* Keep section dividers with the first day / first category (no blank title pages) */
+  .part-divider-page + .meal-day,
+  .part-divider-page + .recipe-cat-heading,
+  .part-divider-page + .chapter-page,
+  .part-divider-page + .calories-guide {
+    break-before: avoid !important;
+    page-break-before: avoid !important;
+  }
+
+  .chapter-page,
+  .toc.chapter-page {
+    box-shadow: none !important;
+    break-inside: auto;
+  }
+
+  /* —— Meal plan: one day per page start —— */
+  .meal-day {
+    break-before: page !important;
+    page-break-before: always !important;
+    break-after: auto !important;
+    page-break-after: auto !important;
+    /* Prefer keeping the whole day on one page; overflow may continue */
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    box-shadow: none !important;
+    padding: 0.55rem 0.65rem !important;
+    margin: 0 !important;
+  }
+
+  .meal-day .day-header,
+  .meal-day .day-macro-summary,
+  .meal-day .meal-slot {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .meal-day .day-header,
+  .meal-day .day-title {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  .meal-day .day-title {
+    font-size: 0.98rem !important;
+  }
+
+  .meal-day .day-macro-summary {
+    font-size: 0.72rem !important;
+    padding: 0.22rem 0.45rem !important;
+  }
+
+  .meal-day-flow {
+    gap: 0.22rem !important;
+  }
+
+  /* —— Recipes: each recipe starts a new page; block layout for Chromium —— */
+  .recipe-library-grid,
+  .page-cards {
+    display: block !important;
+    grid-template-columns: none !important;
+    gap: 0 !important;
+    margin: 0 !important;
+  }
+
+  .recipe-cat-heading {
+    break-before: page !important;
+    page-break-before: always !important;
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .recipe-cat-heading + .recipe-library-grid,
+  .recipe-cat-heading + .page-cards {
+    break-before: avoid !important;
+    page-break-before: avoid !important;
+  }
+
+  /* Default: every recipe starts on its own page */
+  .recipe-card,
+  .recipe-card.recipe-long {
+    break-before: page !important;
+    page-break-before: always !important;
+    break-after: auto !important;
+    page-break-after: auto !important;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+    display: block !important;
+    margin: 0 0 0.35rem !important;
+  }
+
+  /* Small recipes may share a page (up to ~2 if they both fit) */
+  .recipe-card.recipe-short {
+    break-before: auto !important;
+    page-break-before: auto !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    display: block !important;
+    margin: 0 0 0.75rem !important;
+  }
+
+  /* After a long recipe, force the next card onto a fresh page */
+  .recipe-card.recipe-long + .recipe-card {
+    break-before: page !important;
+    page-break-before: always !important;
+  }
+
+  /* First recipe in a category stays with its heading (same page start) */
+  .recipe-cat-heading + .recipe-library-grid > .recipe-card:first-child,
+  .recipe-cat-heading + .page-cards > .recipe-card:first-child {
+    break-before: avoid !important;
+    page-break-before: avoid !important;
+  }
+
+  .recipe-card-header,
+  .badge-row,
+  .recipe-card .macro-strip,
+  .recipe-facts,
+  .recipe-card .equipment,
+  .recipe-card .steps-intro {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .recipe-card .recipe-title,
+  .recipe-card h4 {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  .recipe-card h4 + ul,
+  .recipe-card h4 + ol,
+  .recipe-card h4 + p,
+  .recipe-card h4 + .ingredient-lines {
+    break-before: avoid !important;
+    page-break-before: avoid !important;
+  }
+
+  .ingredients-table,
+  .ingredient-lines,
+  .recipe-card .card-band,
+  .recipe-card ol.steps li {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .recipe-card,
+  .recipe-card .body,
+  .recipe-card ol.steps {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .recipe-card .body {
+    padding: 0.75rem 0.85rem !important;
+  }
+
+  .recipe-facts {
+    gap: 1.5mm !important;
+    margin: 2mm 0 2.5mm !important;
+  }
+
+  .recipe-facts .fact {
+    padding: 1.2mm 1mm !important;
+  }
+
+  .recipe-card .macro-strip {
+    padding: 1.5mm 1mm !important;
+    margin-bottom: 2.5mm !important;
+  }
+
+  .ingredient-lines li {
+    padding: 1.2mm 2mm !important;
+  }
+
+  .marinade-hint {
+    font-size: 7.5pt !important;
+  }
+
+  .chapter-main .subsection-title,
+  .calories-cat-heading {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  .tip-box,
+  .warning-box {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* —— Calories guide: keep cards/rows intact —— */
+  .calories-guide .calories-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: none !important;
+    gap: 0.28rem !important;
+    margin: 0 0 0.45rem !important;
+  }
+
+  .calories-guide .calories-row {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 0.28rem !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    break-before: auto;
+  }
+
+  .calories-guide .cal-card {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .calories-guide .calories-cat-heading,
+  .calories-guide .subsection-title {
+    break-after: avoid !important;
+    page-break-after: avoid !important;
+    margin-top: 0.55rem !important;
+    margin-bottom: 0.28rem !important;
+  }
+
+  .calories-guide .calories-cat-heading + .calories-grid,
+  .calories-guide .subsection-title + .calories-grid {
+    break-before: avoid !important;
+    page-break-before: avoid !important;
+  }
+
+  .chapter-page {
+    padding: 0.5rem 0.55rem !important;
+    margin: 0.3rem 0 !important;
+    border-radius: 10px !important;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}
+
+/* ——— Daily 4-section handbook ——— */
+.basics-compact .chapter-main {
+  max-width: 52rem;
+}
+
+.recipe-cat-heading {
+  font-size: 1.15rem !important;
+  font-weight: 700;
+  color: #155c39;
+  margin: 1rem 0 0.55rem !important;
+  padding: 0.35rem 0;
+  border-bottom: 2px solid #d9ebe1;
+}
+
+.meal-day-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+/* Daily pages — compact header + one-line macros */
+.digital-handbook .meal-day,
+.composed-manuscript .meal-day {
+  padding: 0.65rem 0.8rem !important;
+  margin: 0.45rem 0 !important;
+}
+
+.digital-handbook .meal-day .day-header,
+.composed-manuscript .meal-day .day-header {
+  margin-bottom: 0.4rem !important;
+}
+
+.digital-handbook .meal-day .day-title,
+.composed-manuscript .meal-day .day-title {
+  font-size: 1.02rem !important;
+  margin: 0 0 0.18rem !important;
+  line-height: 1.25 !important;
+}
+
+.digital-handbook .meal-day .day-goal,
+.digital-handbook .meal-day .day-chip,
+.composed-manuscript .meal-day .day-goal,
+.composed-manuscript .meal-day .day-chip {
+  display: none !important;
+}
+
+/* APPROVED meal-day layout — compact rows + macro chips + ingredient column.
+   Do not replace without explicit user approval. See premium-polish.css .meal-day-compact */
+.meal-day-compact {
+  padding: 0.75rem 0.85rem !important;
+  border-radius: 14px !important;
+  border: 1px solid #e8eae9 !important;
+  background: #fff !important;
+}
+
+.meal-day-compact .day-title {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  margin: 0 0 0.45rem !important;
+  color: #141414 !important;
+}
+
+.meal-day-compact .day-macro-chips,
+.digital-handbook .meal-day .day-macro-chips,
+.composed-manuscript .meal-day .day-macro-chips {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem !important;
+  align-items: center;
+  margin: 0 0 0.65rem !important;
+  padding: 0.45rem 0.65rem !important;
+  background: #f7f8fa !important;
+  border: 1px solid #ececec !important;
+  border-radius: 10px !important;
+  font-size: 0.78rem !important;
+  color: #444 !important;
+  line-height: 1.35 !important;
+}
+
+.meal-day-compact .day-macro-chips .dmc strong {
+  color: #155c39 !important;
+  font-weight: 700 !important;
+  margin-inline-end: 0.15rem;
+}
+
+.meal-day-compact .meal-day-flow {
+  gap: 0.45rem !important;
+}
+
+.meal-day-compact .meal-slot-row,
+.digital-handbook .meal-day .meal-slot-row,
+.composed-manuscript .meal-day .meal-slot-row {
+  display: grid !important;
+  /* RTL: اسم الوجبة | صورة (اختياري) | تفاصيل | مكونات (~نصف الصف) */
+  grid-template-columns: 5.25rem 5.5rem minmax(0, 0.88fr) minmax(0, 1.12fr) !important;
+  gap: 0.55rem 0.75rem !important;
+  align-items: stretch;
+  padding: 0.55rem 0.65rem !important;
+  margin: 0 !important;
+  background: #fff !important;
+  border: 1px solid #ececec !important;
+  border-radius: 12px !important;
+}
+
+/* الافتراضي: من غير صورة حتى يختار المستخدم (معاينة A/B تضيف meal-day-photo) */
+.meal-day-compact:not(.meal-day-photo) .slot-visual,
+.digital-handbook .meal-day-compact:not(.meal-day-photo) .slot-visual,
+.composed-manuscript .meal-day-compact:not(.meal-day-photo) .slot-visual {
+  display: none !important;
+}
+
+.meal-day-compact:not(.meal-day-photo) .meal-slot-row,
+.digital-handbook .meal-day-compact:not(.meal-day-photo) .meal-slot-row,
+.composed-manuscript .meal-day-compact:not(.meal-day-photo) .meal-slot-row {
+  grid-template-columns: 5.25rem minmax(0, 0.9fr) minmax(0, 1.15fr) !important;
+}
+
+/* بدون صورة — صريح (نفس الافتراضي) */
+.meal-day-compact.meal-day-no-photo .meal-slot-row,
+.digital-handbook .meal-day-no-photo .meal-slot-row,
+.composed-manuscript .meal-day-no-photo .meal-slot-row {
+  grid-template-columns: 5.25rem minmax(0, 0.9fr) minmax(0, 1.15fr) !important;
+}
+
+.meal-day-compact.meal-day-photo .meal-slot-row,
+.digital-handbook .meal-day-photo .meal-slot-row,
+.composed-manuscript .meal-day-photo .meal-slot-row {
+  grid-template-columns: 5.25rem 5.5rem minmax(0, 0.88fr) minmax(0, 1.12fr) !important;
+}
+
+.meal-day-compact.meal-day-photo .slot-visual,
+.digital-handbook .meal-day-photo .slot-visual,
+.composed-manuscript .meal-day-photo .slot-visual {
+  display: block !important;
+}
+
+.meal-day-compact .slot-name {
+  grid-row: auto !important;
+  grid-column: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 3.5rem;
+  padding: 0.35rem 0.25rem !important;
+  border-radius: 10px !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  text-align: center;
+  line-height: 1.25 !important;
+}
+
+.meal-day-compact .meal-slot[data-slot="breakfast"] .slot-name { background: #1f7a4d !important; }
+.meal-day-compact .meal-slot[data-slot="lunch"] .slot-name { background: #1d4f8c !important; }
+.meal-day-compact .meal-slot[data-slot="dinner"] .slot-name { background: #6b3fa0 !important; }
+.meal-day-compact .meal-slot[data-slot="morning-snack"] .slot-name,
+.meal-day-compact .meal-slot[data-slot="afternoon-snack"] .slot-name,
+.meal-day-compact .meal-slot[data-slot="evening-snack"] .slot-name {
+  background: #c45f0d !important;
+}
+
+/* Placeholder صورة (دائرة) — يظهر في نسخة meal-day-photo فقط */
+.meal-day-compact .slot-visual {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  align-self: center;
+  justify-self: center;
+  background: linear-gradient(145deg, #e8f2ec, #f3f4f6);
+  border: 2px solid #e0e5e2;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.meal-day-compact.meal-day-photo .slot-visual,
+.digital-handbook .meal-day-photo .slot-visual,
+.composed-manuscript .meal-day-photo .slot-visual {
+  width: 5.5rem;
+  height: 5.5rem;
+}
+
+.meal-day-compact .meal-slot[data-slot="breakfast"] .slot-visual {
+  background: linear-gradient(145deg, #d8efe3, #eef7f2);
+  border-color: #c5e0d3;
+}
+.meal-day-compact .meal-slot[data-slot="lunch"] .slot-visual {
+  background: linear-gradient(145deg, #d9e6f7, #eef4fc);
+  border-color: #c5d8ef;
+}
+.meal-day-compact .meal-slot[data-slot="dinner"] .slot-visual {
+  background: linear-gradient(145deg, #e8dff3, #f5f0fa);
+  border-color: #d5c6e8;
+}
+.meal-day-compact .meal-slot[data-slot="morning-snack"] .slot-visual,
+.meal-day-compact .meal-slot[data-slot="afternoon-snack"] .slot-visual,
+.meal-day-compact .meal-slot[data-slot="evening-snack"] .slot-visual {
+  background: linear-gradient(145deg, #f7e4d4, #fbf3eb);
+  border-color: #efd2b8;
+}
+
+.meal-day-compact .slot-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.12rem;
+}
+
+.meal-day-compact .slot-meal {
+  margin: 0 !important;
+  grid-column: auto !important;
+}
+
+.meal-day-compact .recipe-name-link,
+.digital-handbook .meal-day-compact .recipe-name-link {
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  color: #141414 !important;
+  text-decoration: none !important;
+  line-height: 1.35 !important;
+}
+
+.meal-day-compact .slot-macros {
+  margin: 0 !important;
+  font-size: 0.78rem !important;
+  color: #5a6b61 !important;
+  font-weight: 600;
+}
+
+.meal-day-compact .meta.alt {
+  margin: 0.1rem 0 0 !important;
+  font-size: 0.72rem !important;
+  color: #8a8a8a !important;
+  grid-column: auto !important;
+}
+
+.meal-day-compact .slot-ings {
+  background: #fafbfc;
+  border-radius: 10px;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #e8eaec;
+  align-self: stretch;
+  min-width: 0;
+}
+
+.meal-day-compact .slot-ings h4 {
+  margin: 0 0 0.35rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  color: #5a5a5a !important;
+}
+
+.meal-day-compact .slot-ings ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.22rem 0.75rem;
+}
+
+.meal-day-compact .slot-ings li {
+  margin: 0 !important;
+  font-size: 0.78rem;
+  color: #333;
+  line-height: 1.4;
+}
+
+.meal-day-compact .slot-ings .ing-g {
+  font-weight: 700;
+  color: #155c39;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.meal-day-compact .slot-ings a.ing-name {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px dotted #b7cfc2;
+}
+
+.meal-day-compact .slot-ings a.ing-name:hover {
+  color: #155c39;
+  border-bottom-color: #155c39;
+}
+
+.meal-day-compact .day-foot-tip {
+  margin: 0.65rem 0 0 !important;
+  padding: 0.5rem 0.7rem !important;
+  background: #eef4fc;
+  border: 1px solid #dce8f7;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  color: #3a4f6a;
+  line-height: 1.45;
+}
+
+.meal-day-compact .day-foot-tip p {
+  margin: 0.1rem 0 !important;
+}
+
+@media (max-width: 700px) {
+  .meal-day-compact .meal-slot-row,
+  .meal-day-compact.meal-day-no-photo .meal-slot-row,
+  .meal-day-compact.meal-day-photo .meal-slot-row {
+    grid-template-columns: 4.5rem 1fr !important;
+  }
+  .meal-day-compact .slot-visual { display: none !important; }
+  .meal-day-compact .slot-ings {
+    grid-column: 1 / -1;
+  }
+  .meal-day-compact .slot-ings ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  /* Beat .digital-handbook .meal-day .meal-slot-row (4-col) specificity —
+     empty left column was a leftover 4th grid track with no photo. */
+  /* Disable the screen mobile stack during print (was shredding day rows). */
+  .digital-handbook .meal-day-compact .meal-slot-row,
+  .composed-manuscript .meal-day-compact .meal-slot-row,
+  .digital-handbook .meal-day-compact.meal-day-no-photo .meal-slot-row,
+  .composed-manuscript .meal-day-compact.meal-day-no-photo .meal-slot-row,
+  .digital-handbook .meal-day-compact:not(.meal-day-photo) .meal-slot-row,
+  .composed-manuscript .meal-day-compact:not(.meal-day-photo) .meal-slot-row {
+    display: grid !important;
+    /* badge | meal info | ingredients — no empty 4th photo track */
+    grid-template-columns: 15mm minmax(0, 1.15fr) minmax(0, 1fr) !important;
+    gap: 2mm 2.5mm !important;
+    align-items: stretch !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    width: 100% !important;
+  }
+
+  .digital-handbook .meal-day-compact .slot-visual,
+  .composed-manuscript .meal-day-compact .slot-visual,
+  .meal-day-compact .slot-visual {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  .digital-handbook .meal-day-compact .slot-ings,
+  .composed-manuscript .meal-day-compact .slot-ings,
+  .meal-day-compact .slot-ings {
+    grid-column: auto !important;
+    text-align: right !important;
+    direction: rtl !important;
+    align-self: stretch !important;
+  }
+
+  .meal-day-compact {
+    font-size: 9pt !important;
+  }
+
+  .meal-day-compact .slot-ings ul {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 1mm 3mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+
+  .meal-day-compact .slot-ings li {
+    font-size: 7.8pt !important;
+    line-height: 1.3 !important;
+    text-align: right !important;
+  }
+
+  .meal-day-compact .slot-ings a.ing-name {
+    border-bottom: 0 !important;
+    color: inherit !important;
+  }
+
+  .meal-day-compact .day-macro-chips {
+    flex-wrap: wrap !important;
+    gap: 1.5mm !important;
+  }
+
+  .meal-day-compact .slot-name {
+    min-height: 11mm !important;
+    font-size: 7.5pt !important;
+  }
+
+  .meal-day-compact .day-kicker {
+    display: none !important; /* avoid duplicated day title line in print */
+  }
+
+  .chapter-page table.book-table tbody {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2.2mm !important;
+  }
+
+  .chapter-page table.book-table tr {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 3mm !important;
+    width: 100% !important;
+    direction: rtl !important;
+    background: #f3f5f4 !important;
+    border-radius: 8px !important;
+    padding: 2.5mm 3.5mm !important;
+  }
+
+  .chapter-page table.book-table td:first-child {
+    flex: 0 0 auto !important;
+    text-align: right !important;
+    white-space: nowrap !important;
+    min-width: 20mm !important;
+    color: #666 !important;
+  }
+
+  .chapter-page table.book-table td:last-child {
+    flex: 1 1 auto !important;
+    text-align: right !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+  }
+
+  .chapter-page ol {
+    padding-inline-start: 0 !important;
+    padding-inline-end: 6mm !important;
+    list-style-position: outside !important;
+  }
+
+  body.book.digital-handbook,
+  body.book.composed-manuscript,
+  #manuscript {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .weeks-index {
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .recipe-card .body {
+    overflow: visible !important;
+  }
+
+  .recipe-card ol.steps-detailed li {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+}
+
+/* ——— Professional polish: numbers · snack color · day chrome · weeks · calories ——— */
+.meal-day-compact .num,
+.meal-day-compact .day-macro-chips strong,
+.meal-day-compact .slot-macros .num,
+.meal-day-compact .ing-g {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+.meal-day-compact .day-kicker {
+  margin: 0 0 0.2rem !important;
+  font-size: 0.68rem !important;
+  font-weight: 600;
+  color: #8a8a8a !important;
+  letter-spacing: 0.01em;
+}
+
+.meal-day-compact .day-title {
+  margin-top: 0 !important;
+}
+
+/* Unified snack color */
+.meal-day-compact .meal-slot[data-slot="morning-snack"] .slot-name,
+.meal-day-compact .meal-slot[data-slot="afternoon-snack"] .slot-name,
+.meal-day-compact .meal-slot[data-slot="evening-snack"] .slot-name {
+  background: #c45f0d !important;
+}
+
+.meal-day-compact .slot-practical {
+  margin: 0.08rem 0 0 !important;
+  font-size: 0.7rem !important;
+  color: #6a7a72 !important;
+  line-height: 1.35;
+}
+
+.meal-day-compact .slot-macros {
+  font-variant-numeric: tabular-nums;
+}
+
+.meal-day-compact .slot-ings a.ing-name {
+  border-bottom: 1px solid #c5d9cc;
+}
+
+.meal-day-compact .slot-ings a.ing-name:hover,
+.meal-day-compact .slot-ings a.ing-name:focus-visible {
+  color: #155c39;
+  border-bottom: 1px solid #155c39;
+  outline: none;
+}
+
+/* Weeks index */
+.weeks-index .weeks-index-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.weeks-index .week-index-row {
+  display: grid;
+  grid-template-columns: 7rem 1fr;
+  gap: 0.55rem;
+  align-items: center;
+  padding: 0.55rem 0.7rem;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+}
+
+.weeks-index .week-index-title {
+  margin: 0 !important;
+  font-size: 0.95rem !important;
+  font-weight: 700;
+  color: #155c39;
+}
+
+.weeks-index .week-day-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.weeks-index .week-day-link {
+  display: inline-block;
+  padding: 0.28rem 0.55rem;
+  border-radius: 8px;
+  background: #f0f7f3;
+  border: 1px solid #d9ebe1;
+  color: #2a4738 !important;
+  text-decoration: none !important;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.weeks-index .week-day-link:hover {
+  background: #e0efe6;
+  color: #155c39 !important;
+}
+
+/* Calories guide — same family as day cards */
+.calories-guide .cal-card {
+  background: #f7f9f8 !important;
+  border: 1px solid #e6ebe8 !important;
+  border-radius: 10px !important;
+  padding: 0.5rem 0.6rem !important;
+}
+
+.calories-guide .cal-name {
+  font-size: 0.9rem !important;
+  color: #141414 !important;
+}
+
+.calories-guide .cal-meta {
+  color: #8a8a8a !important;
+}
+
+.calories-guide .cal-macros {
+  background: #f0f7f3;
+  border-radius: 8px;
+  padding: 0.3rem 0.2rem;
+  margin-top: 0.2rem;
+}
+
+.calories-guide .cal-macros strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.calories-guide .calories-cat-heading,
+.calories-guide .subsection-title {
+  color: #155c39 !important;
+  border-bottom: 2px solid #d9ebe1;
+  padding-bottom: 0.25rem;
+  margin-top: 0.85rem !important;
+}
+
+.ingredient-lines a.ing-name {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px dotted #b7cfc2;
+}
+
+.ingredient-lines a.ing-name:hover,
+.ingredient-lines a.ing-protein:hover {
+  color: #155c39;
+}
+
+.ingredient-lines a.ing-protein {
+  border-bottom-color: #e07a1f;
+}
+
+.ingredient-lines .ing-links {
+  display: inline-flex;
+  gap: 0.35rem;
+  margin-inline-start: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.ingredient-lines .ing-marinade {
+  color: #c45f0d;
+  text-decoration: none;
+  border-bottom: 1px dotted #efc09a;
+}
+
+.ingredient-lines .ing-cal {
+  color: #1d4f8c;
+  text-decoration: none;
+  border-bottom: 1px dotted #b7c8de;
+}
+
+.marinade-hint {
+  margin: 0.15rem 0 0.35rem !important;
+  font-size: 0.78rem !important;
+  color: #666 !important;
+  line-height: 1.4;
+}
+
+.marinade-hint .marinade-chip {
+  color: #c45f0d;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px dotted #efc09a;
+}
+
+.marinade-hint .marinade-chip:hover {
+  color: #9a4a0a;
+}
+
+.calories-guide .calories-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin: 0 0 0.55rem;
+}
+
+/* Screen: dissolve row wrappers so cards fill the 2-col grid */
+.calories-guide .calories-row {
+  display: contents;
+}
+
+.cal-card {
+  background: #f7f8fa;
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.cal-name {
+  margin: 0 0 0.1rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #141414;
+}
+
+.cal-meta {
+  margin: 0 0 0.3rem;
+  font-size: 0.65rem;
+  color: #8a8a8a;
+}
+
+.cal-macros {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.15rem;
+  font-size: 0.62rem;
+  color: #5a6b61;
+  text-align: center;
+}
+
+.cal-macros strong {
+  display: block;
+  color: #155c39;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* (print pagination for calories/recipes is in the main @media print block above) */
+
+@page {
+  size: A4 portrait;
+  margin: 14mm 11mm 16mm 11mm;
+}

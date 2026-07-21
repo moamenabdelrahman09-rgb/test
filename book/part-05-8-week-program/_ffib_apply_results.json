@@ -1,0 +1,957 @@
+{
+  "adjusted": 36,
+  "results": [
+    {
+      "wd": "W01-D01",
+      "slots": [
+        "BRK-001",
+        "SNK-017",
+        "LUN-001",
+        "SNK-002",
+        "DIN-017",
+        "SNK-007"
+      ],
+      "F": 57,
+      "Fib": 29,
+      "kcal": 1970,
+      "P": 182,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W01-D02",
+      "slots": [
+        "BRK-004",
+        "SNK-017",
+        "LUN-016",
+        "SNK-010",
+        "DIN-039",
+        "PRD-002"
+      ],
+      "F": 63,
+      "Fib": 30,
+      "kcal": 1968,
+      "P": 177,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W01-D03",
+      "slots": [
+        "BRK-016",
+        "SNK-017",
+        "LUN-013",
+        "SNK-012",
+        "DIN-040",
+        "SNK-017"
+      ],
+      "F": 57,
+      "Fib": 31,
+      "kcal": 2020,
+      "P": 176,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W01-D04",
+      "slots": [
+        "BRK-003",
+        "SNK-007",
+        "LUN-037",
+        "SNK-017",
+        "DIN-012",
+        "DST-034"
+      ],
+      "F": 58,
+      "Fib": 35,
+      "kcal": 2035,
+      "P": 177,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W01-D05",
+      "slots": [
+        "BRK-009",
+        "SNK-017",
+        "LUN-003",
+        "SNK-019",
+        "DIN-020",
+        "PRD-011"
+      ],
+      "F": 59,
+      "Fib": 30,
+      "kcal": 1979,
+      "P": 185,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W01-D06",
+      "slots": [
+        "BRK-010",
+        "SNK-017",
+        "LUN-031",
+        "SNK-008",
+        "DIN-008",
+        "SNK-001"
+      ],
+      "F": 69,
+      "Fib": 25,
+      "kcal": 1960,
+      "P": 175,
+      "changed": true,
+      "tag": "m1s2"
+    },
+    {
+      "wd": "W01-D07",
+      "slots": [
+        "BRK-013",
+        "SNK-001",
+        "LUN-004",
+        "SNK-011",
+        "DIN-027",
+        "SNK-017"
+      ],
+      "F": 61,
+      "Fib": 25,
+      "kcal": 1950,
+      "P": 184,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W02-D01",
+      "slots": [
+        "BRK-011",
+        "PRD-011",
+        "LUN-028",
+        "SNK-023",
+        "DIN-002",
+        "SNK-018"
+      ],
+      "F": 55,
+      "Fib": 32,
+      "kcal": 1989,
+      "P": 179,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W02-D02",
+      "slots": [
+        "BRK-012",
+        "DST-015",
+        "LUN-014",
+        "SNK-012",
+        "DIN-007",
+        "SNK-017"
+      ],
+      "F": 59,
+      "Fib": 26,
+      "kcal": 2046,
+      "P": 179,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W02-D03",
+      "slots": [
+        "BRK-008",
+        "SNK-015",
+        "LUN-040",
+        "SNK-012",
+        "DIN-029",
+        "SNK-024"
+      ],
+      "F": 56,
+      "Fib": 27,
+      "kcal": 1980,
+      "P": 175,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W02-D04",
+      "slots": [
+        "BRK-017",
+        "SNK-029",
+        "LUN-019",
+        "SNK-008",
+        "DIN-028",
+        "SNK-025"
+      ],
+      "F": 59,
+      "Fib": 31,
+      "kcal": 1950,
+      "P": 178,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W02-D05",
+      "slots": [
+        "BRK-019",
+        "SNK-001",
+        "LUN-035",
+        "SNK-007",
+        "DIN-003",
+        "ICE-001"
+      ],
+      "F": 57,
+      "Fib": 27,
+      "kcal": 1962,
+      "P": 178,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W02-D06",
+      "slots": [
+        "BRK-005",
+        "SNK-013",
+        "LUN-007",
+        "SNK-012",
+        "DIN-018",
+        "SNK-007"
+      ],
+      "F": 55,
+      "Fib": 30,
+      "kcal": 2020,
+      "P": 184,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W02-D07",
+      "slots": [
+        "BRK-024",
+        "SNK-017",
+        "LUN-006",
+        "SNK-012",
+        "DIN-023",
+        "SNK-007"
+      ],
+      "F": 57,
+      "Fib": 32,
+      "kcal": 2050,
+      "P": 182,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W03-D01",
+      "slots": [
+        "BRK-007",
+        "SNK-022",
+        "LUN-008",
+        "SNK-012",
+        "DIN-010",
+        "SNK-019"
+      ],
+      "F": 57,
+      "Fib": 34,
+      "kcal": 1950,
+      "P": 180,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W03-D02",
+      "slots": [
+        "BRK-027",
+        "SNK-008",
+        "LUN-002",
+        "SNK-012",
+        "DIN-022",
+        "SNK-022"
+      ],
+      "F": 67,
+      "Fib": 35,
+      "kcal": 1970,
+      "P": 179,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W03-D03",
+      "slots": [
+        "BRK-018",
+        "PRD-011",
+        "LUN-011",
+        "SNK-022",
+        "DIN-032",
+        "SNK-019"
+      ],
+      "F": 55,
+      "Fib": 30,
+      "kcal": 1989,
+      "P": 180,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W03-D04",
+      "slots": [
+        "BRK-015",
+        "SNK-029",
+        "LUN-005",
+        "PRD-002",
+        "DIN-026",
+        "SNK-010"
+      ],
+      "F": 70,
+      "Fib": 34,
+      "kcal": 1978,
+      "P": 184,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W03-D05",
+      "slots": [
+        "BRK-020",
+        "SNK-013",
+        "LUN-010",
+        "SNK-017",
+        "DIN-008",
+        "SNK-022"
+      ],
+      "F": 66,
+      "Fib": 25,
+      "kcal": 1970,
+      "P": 183,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W03-D06",
+      "slots": [
+        "BRK-006",
+        "SNK-004",
+        "LUN-030",
+        "SNK-016",
+        "DIN-019",
+        "SNK-029"
+      ],
+      "F": 69,
+      "Fib": 32,
+      "kcal": 1970,
+      "P": 185,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W03-D07",
+      "slots": [
+        "BRK-028",
+        "SNK-013",
+        "LUN-024",
+        "SNK-019",
+        "DIN-031",
+        "PRD-002"
+      ],
+      "F": 56,
+      "Fib": 25,
+      "kcal": 1968,
+      "P": 182,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W04-D01",
+      "slots": [
+        "BRK-008",
+        "PRD-002",
+        "LUN-027",
+        "SNK-013",
+        "DIN-007",
+        "SNK-010"
+      ],
+      "F": 66,
+      "Fib": 33,
+      "kcal": 2018,
+      "P": 181,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W04-D02",
+      "slots": [
+        "BRK-025",
+        "PRD-002",
+        "LUN-038",
+        "SNK-017",
+        "DIN-029",
+        "SNK-022"
+      ],
+      "F": 57,
+      "Fib": 26,
+      "kcal": 1998,
+      "P": 177,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W04-D03",
+      "slots": [
+        "BRK-030",
+        "SNK-017",
+        "LUN-033",
+        "SNK-017",
+        "DIN-038",
+        "DST-005"
+      ],
+      "F": 56,
+      "Fib": 35,
+      "kcal": 1951,
+      "P": 176,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W04-D04",
+      "slots": [
+        "BRK-023",
+        "SNK-017",
+        "LUN-021",
+        "SNK-017",
+        "DIN-039",
+        "SNK-012"
+      ],
+      "F": 58,
+      "Fib": 29,
+      "kcal": 1950,
+      "P": 184,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W04-D05",
+      "slots": [
+        "BRK-029",
+        "SNK-008",
+        "LUN-036",
+        "SNK-012",
+        "DIN-033",
+        "SNK-017"
+      ],
+      "F": 69,
+      "Fib": 27,
+      "kcal": 1990,
+      "P": 179,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W04-D06",
+      "slots": [
+        "BRK-022",
+        "SNK-017",
+        "LUN-011",
+        "SNK-013",
+        "DIN-003",
+        "SNK-007"
+      ],
+      "F": 66,
+      "Fib": 25,
+      "kcal": 2040,
+      "P": 175,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W04-D07",
+      "slots": [
+        "BRK-026",
+        "SNK-012",
+        "LUN-040",
+        "SNK-017",
+        "DIN-022",
+        "SNK-017"
+      ],
+      "F": 55,
+      "Fib": 27,
+      "kcal": 2010,
+      "P": 182,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W05-D01",
+      "slots": [
+        "BRK-006",
+        "SNK-013",
+        "LUN-005",
+        "SNK-017",
+        "DIN-013",
+        "SNK-015"
+      ],
+      "F": 65,
+      "Fib": 33,
+      "kcal": 2010,
+      "P": 179,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W05-D02",
+      "slots": [
+        "BRK-007",
+        "SNK-015",
+        "LUN-012",
+        "SNK-007",
+        "DIN-012",
+        "DST-021"
+      ],
+      "F": 55,
+      "Fib": 33,
+      "kcal": 2043,
+      "P": 185,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W05-D03",
+      "slots": [
+        "BRK-009",
+        "SNK-019",
+        "LUN-013",
+        "SNK-017",
+        "DIN-015",
+        "PRD-002"
+      ],
+      "F": 57,
+      "Fib": 32,
+      "kcal": 1978,
+      "P": 181,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W05-D04",
+      "slots": [
+        "BRK-010",
+        "SNK-019",
+        "LUN-014",
+        "PRD-011",
+        "DIN-014",
+        "DST-005"
+      ],
+      "F": 62,
+      "Fib": 31,
+      "kcal": 2030,
+      "P": 182,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W05-D05",
+      "slots": [
+        "BRK-011",
+        "SNK-018",
+        "LUN-024",
+        "SNK-007",
+        "DIN-016",
+        "PRD-011"
+      ],
+      "F": 56,
+      "Fib": 29,
+      "kcal": 2019,
+      "P": 178,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W05-D06",
+      "slots": [
+        "BRK-012",
+        "SNK-025",
+        "LUN-018",
+        "SNK-026",
+        "DIN-017",
+        "DST-015"
+      ],
+      "F": 55,
+      "Fib": 31,
+      "kcal": 1986,
+      "P": 176,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W05-D07",
+      "slots": [
+        "BRK-013",
+        "SNK-013",
+        "LUN-019",
+        "SNK-016",
+        "DIN-018",
+        "SNK-016"
+      ],
+      "F": 62,
+      "Fib": 35,
+      "kcal": 1950,
+      "P": 178,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W06-D01",
+      "slots": [
+        "BRK-014",
+        "SNK-015",
+        "LUN-021",
+        "SNK-019",
+        "DIN-010",
+        "PRD-011"
+      ],
+      "F": 64,
+      "Fib": 30,
+      "kcal": 1959,
+      "P": 180,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W06-D02",
+      "slots": [
+        "BRK-015",
+        "SNK-010",
+        "LUN-037",
+        "SNK-017",
+        "DIN-020",
+        "DST-007"
+      ],
+      "F": 55,
+      "Fib": 32,
+      "kcal": 1989,
+      "P": 179,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W06-D03",
+      "slots": [
+        "BRK-017",
+        "SNK-015",
+        "LUN-038",
+        "SNK-017",
+        "DIN-021",
+        "PRD-002"
+      ],
+      "F": 57,
+      "Fib": 34,
+      "kcal": 1968,
+      "P": 181,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W06-D04",
+      "slots": [
+        "BRK-018",
+        "PRD-011",
+        "LUN-033",
+        "SNK-025",
+        "DIN-022",
+        "DST-007"
+      ],
+      "F": 69,
+      "Fib": 35,
+      "kcal": 1978,
+      "P": 183,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W06-D05",
+      "slots": [
+        "BRK-016",
+        "SNK-014",
+        "LUN-027",
+        "SNK-022",
+        "DIN-023",
+        "PRD-001"
+      ],
+      "F": 55,
+      "Fib": 31,
+      "kcal": 1992,
+      "P": 178,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W06-D06",
+      "slots": [
+        "BRK-020",
+        "SNK-017",
+        "LUN-028",
+        "SNK-012",
+        "DIN-024",
+        "DST-015"
+      ],
+      "F": 58,
+      "Fib": 26,
+      "kcal": 1986,
+      "P": 184,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W06-D07",
+      "slots": [
+        "BRK-022",
+        "SNK-010",
+        "LUN-011",
+        "SNK-017",
+        "DIN-025",
+        "PRD-002"
+      ],
+      "F": 57,
+      "Fib": 33,
+      "kcal": 1998,
+      "P": 180,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W07-D01",
+      "slots": [
+        "BRK-023",
+        "SNK-007",
+        "LUN-010",
+        "SNK-017",
+        "DIN-026",
+        "PRD-008"
+      ],
+      "F": 59,
+      "Fib": 35,
+      "kcal": 1984,
+      "P": 180,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W07-D02",
+      "slots": [
+        "BRK-024",
+        "SNK-023",
+        "LUN-015",
+        "SNK-022",
+        "DIN-027",
+        "DST-007"
+      ],
+      "F": 55,
+      "Fib": 26,
+      "kcal": 1969,
+      "P": 185,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W07-D03",
+      "slots": [
+        "BRK-017",
+        "SNK-012",
+        "LUN-040",
+        "SNK-017",
+        "DIN-001",
+        "SNK-015"
+      ],
+      "F": 58,
+      "Fib": 32,
+      "kcal": 1980,
+      "P": 180,
+      "changed": true,
+      "tag": "m1s1"
+    },
+    {
+      "wd": "W07-D04",
+      "slots": [
+        "BRK-027",
+        "SNK-022",
+        "LUN-035",
+        "SNK-017",
+        "DIN-029",
+        "ICE-016"
+      ],
+      "F": 55,
+      "Fib": 33,
+      "kcal": 2004,
+      "P": 182,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W07-D05",
+      "slots": [
+        "BRK-028",
+        "SNK-017",
+        "LUN-025",
+        "SNK-010",
+        "DIN-030",
+        "PRD-011"
+      ],
+      "F": 55,
+      "Fib": 30,
+      "kcal": 1969,
+      "P": 184,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W07-D06",
+      "slots": [
+        "BRK-029",
+        "SNK-010",
+        "LUN-031",
+        "SNK-013",
+        "DIN-031",
+        "DST-007"
+      ],
+      "F": 63,
+      "Fib": 33,
+      "kcal": 2019,
+      "P": 177,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W07-D07",
+      "slots": [
+        "BRK-030",
+        "SNK-018",
+        "LUN-036",
+        "SNK-007",
+        "DIN-032",
+        "PRD-011"
+      ],
+      "F": 56,
+      "Fib": 28,
+      "kcal": 1999,
+      "P": 180,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W08-D01",
+      "slots": [
+        "BRK-008",
+        "SNK-015",
+        "LUN-016",
+        "SNK-017",
+        "DIN-033",
+        "PRD-011"
+      ],
+      "F": 63,
+      "Fib": 30,
+      "kcal": 1999,
+      "P": 180,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W08-D02",
+      "slots": [
+        "BRK-016",
+        "PRD-011",
+        "LUN-014",
+        "SNK-023",
+        "DIN-034",
+        "DST-034"
+      ],
+      "F": 55,
+      "Fib": 30,
+      "kcal": 2034,
+      "P": 175,
+      "changed": true,
+      "tag": "2s"
+    },
+    {
+      "wd": "W08-D03",
+      "slots": [
+        "BRK-021",
+        "PRD-002",
+        "LUN-012",
+        "SNK-005",
+        "DIN-035",
+        "SNK-007"
+      ],
+      "F": 60,
+      "Fib": 27,
+      "kcal": 1978,
+      "P": 181,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W08-D04",
+      "slots": [
+        "BRK-025",
+        "SNK-012",
+        "LUN-037",
+        "SNK-017",
+        "DIN-036",
+        "DST-005"
+      ],
+      "F": 65,
+      "Fib": 27,
+      "kcal": 1991,
+      "P": 184,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W08-D05",
+      "slots": [
+        "BRK-006",
+        "SNK-007",
+        "LUN-013",
+        "SNK-011",
+        "DIN-037",
+        "PRD-001"
+      ],
+      "F": 60,
+      "Fib": 27,
+      "kcal": 2002,
+      "P": 180,
+      "changed": false,
+      "tag": ""
+    },
+    {
+      "wd": "W08-D06",
+      "slots": [
+        "BRK-010",
+        "SNK-017",
+        "LUN-020",
+        "SNK-017",
+        "DIN-038",
+        "DST-015"
+      ],
+      "F": 58,
+      "Fib": 29,
+      "kcal": 2006,
+      "P": 176,
+      "changed": true,
+      "tag": "1s"
+    },
+    {
+      "wd": "W08-D07",
+      "slots": [
+        "BRK-011",
+        "SNK-010",
+        "LUN-011",
+        "SNK-017",
+        "DIN-039",
+        "PRD-002"
+      ],
+      "F": 63,
+      "Fib": 31,
+      "kcal": 1978,
+      "P": 185,
+      "changed": false,
+      "tag": ""
+    }
+  ]
+}

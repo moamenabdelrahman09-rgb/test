@@ -1,0 +1,510 @@
+/* Modern Calm — personal daily handbook theme (screen + print) */
+
+:root {
+  --mc-bg: #f6f7f9;
+  --mc-surface: #ffffff;
+  --mc-text: #1a1d21;
+  --mc-text-secondary: #5c6570;
+  --mc-border: #e4e7ec;
+  --mc-accent: #0f766e;
+  --mc-accent-soft: #ccfbf1;
+  --mc-radius: 11px;
+  --mc-meal-breakfast: #0f766e;
+  --mc-meal-snack: #c2410c;
+  --mc-meal-lunch: #1d4ed8;
+  --mc-meal-dinner: #6d28d9;
+}
+
+/* ——— Shell ——— */
+body.book.modern-calm {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 1rem 1rem 2.5rem;
+  background: var(--mc-bg);
+  color: var(--mc-text);
+  font-family: "IBM Plex Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+  font-size: 10.75pt;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.modern-calm main#manuscript {
+  background: transparent;
+}
+
+body.modern-calm .section-title {
+  color: var(--mc-text);
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+}
+
+body.modern-calm .subtitle,
+body.modern-calm .part-label {
+  color: var(--mc-text-secondary);
+}
+
+body.modern-calm a {
+  color: var(--mc-accent);
+  text-decoration-color: rgba(15, 118, 110, 0.35);
+}
+
+/* ——— Cover ——— */
+body.modern-calm .cover-page.cover-modern-calm {
+  break-after: page;
+  page-break-after: always;
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--mc-border);
+  background: linear-gradient(145deg, #0f766e 0%, #115e59 48%, #134e4a 100%);
+  box-shadow: 0 10px 32px rgba(15, 118, 110, 0.18);
+  min-height: 52vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body.modern-calm .cover-modern-inner {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  color: #fff;
+}
+
+body.modern-calm .cover-modern-inner .cover-title {
+  font-size: clamp(1.85rem, 4.5vw, 2.5rem);
+  font-weight: 700;
+  margin: 0 0 0.65rem;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+}
+
+body.modern-calm .cover-modern-inner .cover-subtitle {
+  margin: 0;
+  font-size: 1rem;
+  opacity: 0.92;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body.modern-calm .cover-with-art {
+  display: none !important;
+}
+
+/* ——— TOC & chapters ——— */
+body.modern-calm .toc,
+body.modern-calm .chapter-page {
+  margin: 0.65rem 0 0.85rem;
+  padding: 0.9rem 1rem;
+  background: var(--mc-surface);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+body.modern-calm .toc-list a {
+  color: var(--mc-accent);
+  line-height: 1.55;
+  font-weight: 600;
+}
+
+body.modern-calm .chapter-page > .chapter-cover,
+body.modern-calm .chapter-page > header.chapter-cover {
+  margin: 0 0 0.55rem;
+  padding: 0 0 0.5rem;
+  border-bottom: 1px solid var(--mc-border);
+  background: transparent;
+}
+
+/* ——— Weeks index + shopping button ——— */
+body.modern-calm .weeks-index-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+body.modern-calm .week-index-row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr auto;
+  align-items: center;
+  gap: 0.45rem 0.55rem;
+  padding: 0.45rem 0.6rem;
+  background: var(--mc-surface);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+}
+
+body.modern-calm .week-index-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--mc-text);
+  white-space: nowrap;
+}
+
+body.modern-calm .week-day-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem;
+}
+
+body.modern-calm .week-day-link {
+  display: inline-block;
+  padding: 0.22rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid var(--mc-border);
+  background: var(--mc-bg);
+  color: var(--mc-text);
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+body.modern-calm .week-day-link:hover {
+  border-color: var(--mc-accent);
+  background: var(--mc-accent-soft);
+  color: var(--mc-accent);
+}
+
+body.modern-calm .week-shopping-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.32rem 0.65rem;
+  border-radius: 8px;
+  background: var(--mc-accent-soft);
+  border: 1px solid #99f6e4;
+  color: var(--mc-accent);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+body.modern-calm .week-shopping-btn:hover {
+  background: #b2f5ea;
+  border-color: var(--mc-accent);
+}
+
+/* ——— Meal days ——— */
+body.modern-calm .meal-day {
+  break-before: page;
+  page-break-before: always;
+  margin: 0.65rem 0 0.85rem;
+  padding: 0.9rem 1rem;
+  background: var(--mc-surface);
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+}
+
+body.modern-calm .meal-day .day-kicker {
+  color: var(--mc-text-secondary);
+  font-size: 0.78rem;
+}
+
+body.modern-calm .meal-day .day-title {
+  color: var(--mc-text);
+  font-weight: 700;
+}
+
+body.modern-calm .day-macro-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+}
+
+body.modern-calm .day-macro-chips .dmc {
+  padding: 0.22rem 0.5rem;
+  border-radius: 8px;
+  background: var(--mc-bg);
+  border: 1px solid var(--mc-border);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+body.modern-calm .meal-slot-row {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  gap: 0.35rem 0.65rem;
+  margin-bottom: 0.55rem;
+  padding: 0.45rem 0.55rem 0.45rem 0.65rem;
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+  background: var(--mc-surface);
+  position: relative;
+  overflow: hidden;
+}
+
+body.modern-calm .meal-slot-row::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--mc-accent);
+}
+
+body.modern-calm .meal-slot-row[data-slot="breakfast"]::before {
+  background: var(--mc-meal-breakfast);
+}
+
+body.modern-calm .meal-slot-row[data-slot="morning-snack"]::before,
+body.modern-calm .meal-slot-row[data-slot="afternoon-snack"]::before,
+body.modern-calm .meal-slot-row[data-slot="evening-snack"]::before {
+  background: var(--mc-meal-snack);
+}
+
+body.modern-calm .meal-slot-row[data-slot="lunch"]::before {
+  background: var(--mc-meal-lunch);
+}
+
+body.modern-calm .meal-slot-row[data-slot="dinner"]::before {
+  background: var(--mc-meal-dinner);
+}
+
+body.modern-calm .slot-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--mc-text-secondary);
+}
+
+body.modern-calm .slot-meal {
+  font-weight: 600;
+  margin: 0 0 0.2rem;
+}
+
+body.modern-calm .slot-meal a.recipe-name-link {
+  color: var(--mc-text);
+  text-decoration: underline;
+  text-decoration-color: rgba(15, 118, 110, 0.4);
+}
+
+body.modern-calm .slot-macros,
+body.modern-calm .slot-practical {
+  font-size: 0.8rem;
+  color: var(--mc-text-secondary);
+  margin: 0.1rem 0;
+}
+
+body.modern-calm .slot-ings {
+  grid-column: 1 / -1;
+  margin-top: 0.15rem;
+  padding-top: 0.35rem;
+  border-top: 1px dashed var(--mc-border);
+}
+
+body.modern-calm .slot-ings h4 {
+  font-size: 0.74rem;
+  color: var(--mc-text-secondary);
+  margin: 0 0 0.25rem;
+}
+
+body.modern-calm .slot-ings li {
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+body.modern-calm .day-foot-tip {
+  margin-top: 0.55rem;
+  padding: 0.45rem 0.6rem;
+  border-radius: 8px;
+  background: var(--mc-bg);
+  border: 1px solid var(--mc-border);
+  font-size: 0.78rem;
+  color: var(--mc-text-secondary);
+}
+
+/* ——— Shopping week pages ——— */
+body.modern-calm .shopping-week-page {
+  break-before: page;
+  page-break-before: always;
+}
+
+body.modern-calm .shopping-back {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+}
+
+body.modern-calm .shopping-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+body.modern-calm .shopping-group h2.shopping-cat {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--mc-accent);
+  margin: 0 0 0.35rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid var(--mc-accent-soft);
+}
+
+body.modern-calm .shopping-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.3rem 0.55rem;
+}
+
+body.modern-calm .shopping-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0.32rem 0.5rem;
+  background: var(--mc-bg);
+  border: 1px solid var(--mc-border);
+  border-radius: 8px;
+  font-size: 0.82rem;
+}
+
+body.modern-calm .shopping-items .shop-name {
+  font-weight: 600;
+  color: var(--mc-text);
+}
+
+body.modern-calm .shopping-items .shop-qty {
+  font-variant-numeric: tabular-nums;
+  color: var(--mc-text-secondary);
+  white-space: nowrap;
+  direction: ltr;
+}
+
+/* ——— Recipes ——— */
+body.modern-calm .touch-category-header {
+  margin: 1.1rem 0 0.6rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--mc-radius);
+  background: var(--mc-accent-soft);
+  border: 1px solid #99f6e4;
+}
+
+body.modern-calm .touch-category-header h2 {
+  margin: 0 0 0.2rem;
+  color: var(--mc-accent);
+}
+
+body.modern-calm .recipe-card {
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+  background: var(--mc-surface);
+}
+
+body.modern-calm .ingredient-lines {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 0.35rem 0.55rem !important;
+  list-style: none !important;
+  margin: 0.15rem 0 0.55rem !important;
+  padding: 0 !important;
+}
+
+body.modern-calm .ingredient-lines li {
+  background: var(--mc-bg) !important;
+  border: 1px solid var(--mc-border) !important;
+  border-radius: 8px !important;
+  padding: 0.3rem 0.5rem !important;
+  font-size: 0.84rem !important;
+}
+
+body.modern-calm .ingredient-lines .ing-name {
+  color: var(--mc-accent) !important;
+  font-weight: 600 !important;
+}
+
+/* ——— Calories guide ——— */
+body.modern-calm .calories-guide .cal-card {
+  border: 1px solid var(--mc-border);
+  border-radius: var(--mc-radius);
+  background: var(--mc-bg);
+}
+
+body.modern-calm .calories-cat-heading {
+  color: var(--mc-accent);
+}
+
+/* ——— Print ——— */
+@media print {
+  body.book.modern-calm {
+    font-size: 10pt;
+    line-height: 1.68;
+    padding: 0;
+    background: #fff;
+    color: #222;
+  }
+
+  body.modern-calm .cover-page.cover-modern-calm {
+    min-height: 0;
+    height: 100vh;
+  }
+
+  body.modern-calm .weeks-plan-combined {
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+  }
+
+  body.modern-calm .week-index-row {
+    grid-template-columns: 4.8rem 1fr auto;
+    padding: 0.3rem 0.45rem;
+  }
+
+  body.modern-calm .week-day-link {
+    padding: 0.18rem 0.38rem;
+    font-size: 0.68rem;
+  }
+
+  body.modern-calm .week-shopping-btn {
+    font-size: 0.68rem;
+    padding: 0.25rem 0.45rem;
+  }
+
+  body.modern-calm .meal-day {
+    break-before: page;
+    page-break-before: always;
+    break-inside: avoid;
+    box-shadow: none;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    padding: 0.35rem 0.45rem;
+  }
+
+  body.modern-calm .shopping-week-page {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  body.modern-calm .shopping-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  body.modern-calm .ingredient-lines {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  body.modern-calm .touch-recipe {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  body.modern-calm a {
+    color: #1a1a1a;
+    text-decoration: none;
+  }
+
+  body.modern-calm .week-shopping-btn {
+    background: var(--mc-accent-soft);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body.modern-calm .meal-slot-row::before {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
