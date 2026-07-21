@@ -1,6 +1,0 @@
-/* Sample-only note: full approved design lives in styles/digital-handbook.css
-   (loaded via book.css). Kept so existing sample links resolve. */
-
-body.sample-publication .sample-screen-note {
-  background: rgba(255, 255, 255, 0.92);
-}

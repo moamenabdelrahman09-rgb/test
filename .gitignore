@@ -1,25 +1,48 @@
+# Ignore everything except the diet handbook essentials (local Project-Atlas files stay on disk)
+/*
+!/.gitignore
+!/README.md
+!/DIET_HANDBOOK.md
+!/book/
+/book/*
+!/book/recipe-library/
+!/book/export/
+/book/export/*
+!/book/export/Diet.html
+!/assets/
+/assets/*
+!/assets/diet-handbook/
+!/assets/cover/
+/assets/cover/*
+!/assets/cover/cover-professional.png
+!/styles/
+/styles/*
+!/styles/modern-calm.css
+!/styles/modern-calm-handbook.css
+!/publish/
+/publish/*
+!/publish/build_diet_modern.py
+!/publish/polish_diet_readability.py
+!/publish/print_diet.py
+!/publish/rebuild_diet_modern_calm.py
+!/publish/upgrade_diet_recipes.py
+
 # Secrets & local env
 .env
 .env.*
 *.pem
 credentials.json
 
-# Python
+# Python / Node / OS
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-
-# Node
 node_modules/
-
-# OS / editor
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
-
-# Temp / caches
 *.log
 *.tmp
 .cache/
